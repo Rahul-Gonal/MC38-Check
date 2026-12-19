@@ -1,0 +1,56 @@
+[
+  {
+    "marker_id": "Ptpn11_G503V",
+    "group": "Tumor_A",
+    "gene": "Ptpn11",
+    "cds_codon": 507,
+    "wt_27mer": "TCCCAGAGGTCGGGGATGGTCCAGACA",
+    "mut_27mer": "TCCCAGAGGTCGGTGATGGTCCAGACA",
+    "note": "SHP2 G503V (597aa isoform codon 507, Wang 2021)"
+  },
+  {
+    "marker_id": "Adpgk_R304M",
+    "group": "Tumor_A",
+    "gene": "Adpgk",
+    "cds_codon": 304,
+    "wt_27mer": "AGTATGACCAACAGGGAGCTCATGAGC",
+    "mut_27mer": "AGTATGACCAACATGGAGCTCATGAGC",
+    "note": "Adpgk R304M neoantigen (Yadav 2014 / Schr\u00f6rs 2023)"
+  },
+  {
+    "marker_id": "Rpl18_Q125R",
+    "group": "Tumor_A",
+    "gene": "Rpl18",
+    "cds_codon": 125,
+    "wt_27mer": "CTCACCTTTGACCAGCTGGCCCTGGAG",
+    "mut_27mer": "CTCACCTTTGACCGGCTGGCCCTGGAG",
+    "note": "Rpl18 Q125R neoantigen (Hos 2019)"
+  },
+  {
+    "marker_id": "Dpagt1_V213L",
+    "group": "Tumor_A",
+    "gene": "Dpagt1",
+    "cds_codon": 213,
+    "wt_27mer": "TGTCTTCAACCTGGTGGAACTGGAAGG",
+    "mut_27mer": "TGTCTTCAACCTGTTGGAACTGGAAGG",
+    "note": "Dpagt1 V213L neoantigen (Yadav 2014)"
+  },
+  {
+    "marker_id": "Reps1_P45A",
+    "group": "Tumor_A",
+    "gene": "Reps1",
+    "cds_codon": 45,
+    "wt_27mer": "GGCCGCGCAGCTGCCCAACGACGTGGT",
+    "mut_27mer": "GGCCGCGCAGCTGGCCAACGACGTGGT",
+    "note": "Reps1 P45A neoantigen (Yadav 2014)"
+  },
+  {
+    "marker_id": "Kras_G13R",
+    "group": "Tumor_C",
+    "gene": "Kras",
+    "cds_codon": 13,
+    "wt_27mer": "GGTTGGAGCTGGTGGCGTAGGCAAGAG",
+    "mut_27mer": "GGTTGGAGCTGGTCGCGTAGGCAAGAG",
+    "note": "KRAS G13R driver (Agalioti 2017)"
+  }
+]

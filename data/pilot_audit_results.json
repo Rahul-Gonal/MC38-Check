@@ -1,0 +1,1496 @@
+{
+  "pilot_summary": {
+    "total_runs": 44,
+    "fourth_study1_runs": 9,
+    "fourth_study2_runs": 5,
+    "cc531_runs": 3,
+    "cmt93_runs": 1,
+    "cohort_2024_2026_runs": 26,
+    "cohort_distribution": {
+      "B": 15,
+      "Unassigned": 4,
+      "A": 7
+    },
+    "cohort_heldout_distribution": {
+      "B": 13,
+      "Unassigned": 4,
+      "A": 6
+    },
+    "fourth_heldout_predictions": {
+      "Fourth": 12
+    }
+  },
+  "discovered_markers": [
+    {
+      "marker_id": "Ptpn11_G503V",
+      "group": "Tumor_A",
+      "sequence": "TCCCAGAGGTCGGTGATGGTCCAGACA",
+      "source": "SHP2 G503V (597aa isoform codon 507, Wang 2021)"
+    },
+    {
+      "marker_id": "Adpgk_R304M",
+      "group": "Tumor_A",
+      "sequence": "AGTATGACCAACATGGAGCTCATGAGC",
+      "source": "Adpgk R304M neoantigen (Yadav 2014 / Schr\u00f6rs 2023)"
+    },
+    {
+      "marker_id": "Rpl18_Q125R",
+      "group": "Tumor_A",
+      "sequence": "CTCACCTTTGACCGGCTGGCCCTGGAG",
+      "source": "Rpl18 Q125R neoantigen (Hos 2019)"
+    },
+    {
+      "marker_id": "Dpagt1_V213L",
+      "group": "Tumor_A",
+      "sequence": "TGTCTTCAACCTGTTGGAACTGGAAGG",
+      "source": "Dpagt1 V213L neoantigen (Yadav 2014)"
+    },
+    {
+      "marker_id": "Reps1_P45A",
+      "group": "Tumor_A",
+      "sequence": "GGCCGCGCAGCTGGCCAACGACGTGGT",
+      "source": "Reps1 P45A neoantigen (Yadav 2014)"
+    },
+    {
+      "marker_id": "Kras_G13R",
+      "group": "Tumor_C",
+      "sequence": "GGTTGGAGCTGGTCGCGTAGGCAAGAG",
+      "source": "KRAS G13R driver (Agalioti 2017)"
+    },
+    {
+      "marker_id": "Npm1_576_T",
+      "group": "Tumor_A",
+      "sequence": "TGGACAGCATCTATTAGCTGTAGAGGA",
+      "source": "Tumor_A marker from SRR37568563"
+    },
+    {
+      "marker_id": "Ppia_529_T",
+      "group": "Tumor_A",
+      "sequence": "ATTTCCGACTGTGTACAGCTCTAATTT",
+      "source": "Tumor_A marker from SRR37568563"
+    },
+    {
+      "marker_id": "Hnrnpu_3151_T",
+      "group": "Tumor_A",
+      "sequence": "AGACTGCCTGCCGTGTAATAGTGGACG",
+      "source": "Tumor_A marker from SRR37568563"
+    },
+    {
+      "marker_id": "B2m_240_A",
+      "group": "Tumor_A",
+      "sequence": "TGCTGAAGAACGGAAAAAAAATTCCTA",
+      "source": "Tumor_A marker from SRR37568563"
+    },
+    {
+      "marker_id": "Srsf2_491_T",
+      "group": "Tumor_A",
+      "sequence": "CCGCCACCCCGTCTGTACGGCGGCGGC",
+      "source": "Tumor_A marker from SRR37568563"
+    },
+    {
+      "marker_id": "Rplp1_363_C",
+      "group": "Tumor_A",
+      "sequence": "GAGGAGAAGAAAGCGGAGGCAAAGAAG",
+      "source": "Tumor_A marker from SRR37568563"
+    },
+    {
+      "marker_id": "Hspa8_553_C",
+      "group": "Tumor_B",
+      "sequence": "GCGACAGGCAACACAAAATGCTGGAAC",
+      "source": "Tumor_B marker from DRR1118894"
+    },
+    {
+      "marker_id": "Aldoa_1191_T",
+      "group": "Tumor_B",
+      "sequence": "ACAAGTGCCCCCTTCTGAAGCCATGGG",
+      "source": "Tumor_B marker from SRR39727630"
+    },
+    {
+      "marker_id": "H2-D1_1498_C",
+      "group": "Tumor_B",
+      "sequence": "CACATGGTGGCTCCCAACCATCTGTAA",
+      "source": "Tumor_B marker from SRR39727630"
+    },
+    {
+      "marker_id": "Hsp90aa1_1248_T",
+      "group": "Tumor_B",
+      "sequence": "TCTGAGGATCTCCTTCTAAATATTTCC",
+      "source": "Tumor_B marker from DRR1118894"
+    },
+    {
+      "marker_id": "Eef2_2689_A",
+      "group": "Tumor_B",
+      "sequence": "CATGCTGCACAGTACCCACCCATCAGA",
+      "source": "Tumor_B marker from SRR39727630"
+    },
+    {
+      "marker_id": "Eef2_2005_T",
+      "group": "Tumor_B",
+      "sequence": "AAAGTATGAGTGGTACGTTGCTGAAGC",
+      "source": "Tumor_B marker from DRR1118894"
+    },
+    {
+      "marker_id": "Rpl4_30_G",
+      "group": "Tumor_B",
+      "sequence": "CAGCCGGGTAGAGGGGAGCGTGGCCTT",
+      "source": "Tumor_B marker from SRR39727630"
+    },
+    {
+      "marker_id": "Trp53_847_T",
+      "group": "Tumor_B",
+      "sequence": "GGGGGCATGAACCTCCGACCTATCCTT",
+      "source": "Tumor_B marker from DRR1118894"
+    },
+    {
+      "marker_id": "Eef1a1_1242_A",
+      "group": "Fourth",
+      "sequence": "GCAAGTTTGCTGAACTTAAAGAAAAGA",
+      "source": "Fourth tumor marker from SRR13594944"
+    },
+    {
+      "marker_id": "Eef2_1248_T",
+      "group": "Fourth",
+      "sequence": "TTAAGAGCTGCGATCCCAAAGGCCCAC",
+      "source": "Fourth tumor marker from SRR13594944"
+    },
+    {
+      "marker_id": "Hsp90aa1_2018_C",
+      "group": "Fourth",
+      "sequence": "GCAAAAGGCAGAGCCTGACAAGAATGA",
+      "source": "Fourth tumor marker from SRR13594944"
+    },
+    {
+      "marker_id": "Hsp90ab1_2054_T",
+      "group": "Fourth",
+      "sequence": "AAGCTGTCAAGGATCTGGTGGTGCTGC",
+      "source": "Fourth tumor marker from SRR13594944"
+    },
+    {
+      "marker_id": "B2m_205_T",
+      "group": "Fourth",
+      "sequence": "AACACAGTTCCACTCGCCTCACATTGA",
+      "source": "Fourth tumor marker from SRR36390740"
+    },
+    {
+      "marker_id": "Hnrnpk_1097_T",
+      "group": "Fourth",
+      "sequence": "GCGTCCCATGCCTTCTTCTAGAAGAGA",
+      "source": "Fourth tumor marker from SRR36390740"
+    },
+    {
+      "marker_id": "Rps18_88_A",
+      "group": "Fourth",
+      "sequence": "GCACATTTTGCGAATACTCAACACCAA",
+      "source": "Fourth tumor marker from SRR13594944"
+    },
+    {
+      "marker_id": "Rps27a_664_T",
+      "group": "Fourth",
+      "sequence": "GTCTGACTTACTGTTTCAACAAACCAG",
+      "source": "Fourth tumor marker from SRR36390740"
+    },
+    {
+      "marker_id": "Axin2_3703_A",
+      "group": "Fourth",
+      "sequence": "CCTTGTGGTTCAAACTTCTTCTGCCTC",
+      "source": "Fourth tumor marker from SRR13594944"
+    },
+    {
+      "marker_id": "Ctnnb1_2577_T",
+      "group": "Fourth",
+      "sequence": "AAGCTTATAAAAGTCAGTGTGGGTGAA",
+      "source": "Fourth tumor marker from SRR36390740"
+    },
+    {
+      "marker_id": "Trp53_901_T",
+      "group": "Fourth",
+      "sequence": "GGGAACCTTCTGGTACGGGACAGCTTT",
+      "source": "Fourth tumor marker from SRR13594948"
+    },
+    {
+      "marker_id": "Rpa1_edit_2350_G",
+      "group": "Shared_Editing",
+      "sequence": "TCAAACAGAAATTGTGTCACAAGTCAT",
+      "source": "Rpa1 A>G editing site (SRR13594946)"
+    },
+    {
+      "marker_id": "Rpa1_edit_2781_G",
+      "group": "Shared_Editing",
+      "sequence": "GGTCAGTTACTTGGGACACAATCCCTG",
+      "source": "Rpa1 A>G editing site (SRR13594947)"
+    },
+    {
+      "marker_id": "Rpa1_edit_2787_G",
+      "group": "Shared_Editing",
+      "sequence": "TTACTTGAGACACGATCCCTGTTTGAA",
+      "source": "Rpa1 A>G editing site (SRR39727630)"
+    }
+  ],
+  "audit1_sharing": {
+    "filtered_non_paralog": {
+      "group_counts": {
+        "A": 7,
+        "B": 15,
+        "Fourth": 14
+      },
+      "cross_group_shared_count": 0,
+      "cross_group_shared_variants": []
+    },
+    "unfiltered_50pct": {
+      "group_counts": {
+        "A": 7,
+        "B": 15,
+        "Fourth": 14
+      },
+      "cross_group_shared_count": 7,
+      "cross_group_shared_variants": [
+        {
+          "variant_id": "Tuba1b:1009:A>G",
+          "groups_meeting_threshold": [
+            "A",
+            "B"
+          ],
+          "group_fractions": {
+            "A": 0.7143,
+            "B": 0.6667,
+            "Fourth": 0.2143
+          }
+        },
+        {
+          "variant_id": "Tuba1b:1123:T>C",
+          "groups_meeting_threshold": [
+            "B",
+            "Fourth"
+          ],
+          "group_fractions": {
+            "A": 0.4286,
+            "B": 0.6,
+            "Fourth": 0.5714
+          }
+        },
+        {
+          "variant_id": "Tuba1b:319:T>C",
+          "groups_meeting_threshold": [
+            "B",
+            "Fourth"
+          ],
+          "group_fractions": {
+            "A": 0.4286,
+            "B": 0.8,
+            "Fourth": 0.6429
+          }
+        },
+        {
+          "variant_id": "Tuba1b:367:C>T",
+          "groups_meeting_threshold": [
+            "B",
+            "Fourth"
+          ],
+          "group_fractions": {
+            "A": 0.4286,
+            "B": 0.6667,
+            "Fourth": 0.5
+          }
+        },
+        {
+          "variant_id": "Tuba1b:445:A>G",
+          "groups_meeting_threshold": [
+            "A",
+            "B",
+            "Fourth"
+          ],
+          "group_fractions": {
+            "A": 0.5714,
+            "B": 0.5333,
+            "Fourth": 0.5
+          }
+        },
+        {
+          "variant_id": "Tuba1b:847:C>T",
+          "groups_meeting_threshold": [
+            "A",
+            "B"
+          ],
+          "group_fractions": {
+            "A": 0.7143,
+            "B": 0.5333,
+            "Fourth": 0.1429
+          }
+        },
+        {
+          "variant_id": "Tuba1b:904:T>C",
+          "groups_meeting_threshold": [
+            "A",
+            "B"
+          ],
+          "group_fractions": {
+            "A": 0.8571,
+            "B": 0.6667,
+            "Fourth": 0.0714
+          }
+        }
+      ]
+    },
+    "unfiltered_relaxed_2plus_runs_in_2plus_groups": [
+      {
+        "variant_id": "B2m:240:G>A",
+        "group_run_counts": {
+          "B": 5,
+          "A": 4
+        }
+      },
+      {
+        "variant_id": "B2m:458:C>T",
+        "group_run_counts": {
+          "Fourth": 1,
+          "A": 3,
+          "B": 2
+        }
+      },
+      {
+        "variant_id": "B2m:516:C>T",
+        "group_run_counts": {
+          "Fourth": 2,
+          "A": 3,
+          "B": 2
+        }
+      },
+      {
+        "variant_id": "B2m:678:C>T",
+        "group_run_counts": {
+          "Fourth": 1,
+          "A": 3,
+          "B": 2
+        }
+      },
+      {
+        "variant_id": "Eef1a1:1091:A>T",
+        "group_run_counts": {
+          "Fourth": 2,
+          "B": 2,
+          "A": 1
+        }
+      },
+      {
+        "variant_id": "Eef1a1:1107:C>A",
+        "group_run_counts": {
+          "Fourth": 3,
+          "B": 3
+        }
+      },
+      {
+        "variant_id": "Gapdh:379:T>C",
+        "group_run_counts": {
+          "Fourth": 2,
+          "B": 2
+        }
+      },
+      {
+        "variant_id": "Hsp90ab1:107:A>C",
+        "group_run_counts": {
+          "Fourth": 6,
+          "B": 4
+        }
+      },
+      {
+        "variant_id": "Pkm:1553:A>T",
+        "group_run_counts": {
+          "Fourth": 3,
+          "B": 2,
+          "A": 1
+        }
+      },
+      {
+        "variant_id": "Rpa1:2350:A>G",
+        "group_run_counts": {
+          "Fourth": 2,
+          "B": 2
+        }
+      },
+      {
+        "variant_id": "Rps27a:319:A>C",
+        "group_run_counts": {
+          "Fourth": 3,
+          "B": 3
+        }
+      },
+      {
+        "variant_id": "Rps27a:324:T>C",
+        "group_run_counts": {
+          "Fourth": 4,
+          "A": 3,
+          "B": 1
+        }
+      },
+      {
+        "variant_id": "Rps27a:324:T>G",
+        "group_run_counts": {
+          "Fourth": 7,
+          "B": 2
+        }
+      },
+      {
+        "variant_id": "Rps6:699:G>C",
+        "group_run_counts": {
+          "Fourth": 13,
+          "B": 3,
+          "A": 2
+        }
+      },
+      {
+        "variant_id": "Tuba1b:1009:A>G",
+        "group_run_counts": {
+          "Fourth": 3,
+          "B": 10,
+          "A": 5
+        }
+      },
+      {
+        "variant_id": "Tuba1b:1123:T>C",
+        "group_run_counts": {
+          "Fourth": 8,
+          "B": 9,
+          "A": 3
+        }
+      },
+      {
+        "variant_id": "Tuba1b:319:T>C",
+        "group_run_counts": {
+          "Fourth": 9,
+          "B": 12,
+          "A": 3
+        }
+      },
+      {
+        "variant_id": "Tuba1b:367:C>T",
+        "group_run_counts": {
+          "Fourth": 7,
+          "B": 10,
+          "A": 3
+        }
+      },
+      {
+        "variant_id": "Tuba1b:445:A>G",
+        "group_run_counts": {
+          "Fourth": 7,
+          "B": 8,
+          "A": 4
+        }
+      },
+      {
+        "variant_id": "Tuba1b:481:T>C",
+        "group_run_counts": {
+          "Fourth": 5,
+          "B": 13,
+          "A": 3
+        }
+      },
+      {
+        "variant_id": "Tuba1b:688:C>T",
+        "group_run_counts": {
+          "Fourth": 4,
+          "B": 9,
+          "A": 3
+        }
+      },
+      {
+        "variant_id": "Tuba1b:847:C>T",
+        "group_run_counts": {
+          "Fourth": 2,
+          "B": 8,
+          "A": 5
+        }
+      },
+      {
+        "variant_id": "Tuba1b:904:T>C",
+        "group_run_counts": {
+          "Fourth": 1,
+          "B": 10,
+          "A": 6
+        }
+      },
+      {
+        "variant_id": "Tuba1b:914:T>A",
+        "group_run_counts": {
+          "Fourth": 5,
+          "B": 7,
+          "A": 6
+        }
+      },
+      {
+        "variant_id": "Tuba1b:916:T>A",
+        "group_run_counts": {
+          "Fourth": 5,
+          "B": 7,
+          "A": 6
+        }
+      }
+    ]
+  },
+  "blood_control_variants_subtracted": 36,
+  "audit2_spectra": {
+    "CC531_DMH": {
+      "run_count": 3,
+      "unique_snvs": 73,
+      "spectrum": {
+        "total_sbs": 73,
+        "counts": {
+          "C>A": 9,
+          "C>G": 5,
+          "C>T": 13,
+          "T>A": 9,
+          "T>C": 29,
+          "T>G": 8
+        },
+        "shares": {
+          "C>A": 0.123288,
+          "C>G": 0.068493,
+          "C>T": 0.178082,
+          "T>A": 0.123288,
+          "T>C": 0.39726,
+          "T>G": 0.109589
+        },
+        "c_to_a_share_ci95": [
+          0.066238,
+          0.218003
+        ],
+        "c_to_t_share_ci95": [
+          0.107134,
+          0.281217
+        ],
+        "cosine_similarity": 1.0,
+        "cosine_ci95": [
+          0.892919,
+          0.994134
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 6,
+          "coding_C>A": 3,
+          "total_CA_class": 9,
+          "G>T_fraction": 0.666667,
+          "G>T_fraction_ci95": [
+            0.354202,
+            0.879416
+          ],
+          "G>T_to_C>A_ratio": 2.0
+        }
+      }
+    },
+    "A": {
+      "run_count": 7,
+      "unique_snvs": 91,
+      "spectrum": {
+        "total_sbs": 91,
+        "counts": {
+          "C>A": 7,
+          "C>G": 12,
+          "C>T": 18,
+          "T>A": 5,
+          "T>C": 34,
+          "T>G": 15
+        },
+        "shares": {
+          "C>A": 0.076923,
+          "C>G": 0.131868,
+          "C>T": 0.197802,
+          "T>A": 0.054945,
+          "T>C": 0.373626,
+          "T>G": 0.164835
+        },
+        "c_to_a_share_ci95": [
+          0.03776,
+          0.150359
+        ],
+        "c_to_t_share_ci95": [
+          0.128945,
+          0.29114
+        ],
+        "cosine_similarity": 0.968399,
+        "cosine_ci95": [
+          0.845515,
+          0.984841
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 7,
+          "coding_C>A": 0,
+          "total_CA_class": 7,
+          "G>T_fraction": 1.0,
+          "G>T_fraction_ci95": [
+            0.64567,
+            1.0
+          ],
+          "G>T_to_C>A_ratio": "inf"
+        }
+      }
+    },
+    "B": {
+      "run_count": 15,
+      "unique_snvs": 238,
+      "spectrum": {
+        "total_sbs": 238,
+        "counts": {
+          "C>A": 26,
+          "C>G": 21,
+          "C>T": 52,
+          "T>A": 33,
+          "T>C": 68,
+          "T>G": 38
+        },
+        "shares": {
+          "C>A": 0.109244,
+          "C>G": 0.088235,
+          "C>T": 0.218487,
+          "T>A": 0.138655,
+          "T>C": 0.285714,
+          "T>G": 0.159664
+        },
+        "c_to_a_share_ci95": [
+          0.075648,
+          0.155253
+        ],
+        "c_to_t_share_ci95": [
+          0.170688,
+          0.27523
+        ],
+        "cosine_similarity": 0.964347,
+        "cosine_ci95": [
+          0.857638,
+          0.988388
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 13,
+          "coding_C>A": 13,
+          "total_CA_class": 26,
+          "G>T_fraction": 0.5,
+          "G>T_fraction_ci95": [
+            0.320606,
+            0.679394
+          ],
+          "G>T_to_C>A_ratio": 1.0
+        }
+      }
+    },
+    "C": {
+      "run_count": 0,
+      "unique_snvs": 0,
+      "spectrum": {
+        "total_sbs": 0,
+        "counts": {
+          "C>A": 0,
+          "C>G": 0,
+          "C>T": 0,
+          "T>A": 0,
+          "T>C": 0,
+          "T>G": 0
+        },
+        "shares": {
+          "C>A": 0.0,
+          "C>G": 0.0,
+          "C>T": 0.0,
+          "T>A": 0.0,
+          "T>C": 0.0,
+          "T>G": 0.0
+        },
+        "c_to_a_share_ci95": [
+          0.0,
+          0.0
+        ],
+        "c_to_t_share_ci95": [
+          0.0,
+          0.0
+        ],
+        "cosine_similarity": 0.0,
+        "cosine_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "strand_bias": {}
+    },
+    "Fourth": {
+      "run_count": 14,
+      "unique_snvs": 182,
+      "spectrum": {
+        "total_sbs": 182,
+        "counts": {
+          "C>A": 14,
+          "C>G": 19,
+          "C>T": 56,
+          "T>A": 17,
+          "T>C": 52,
+          "T>G": 24
+        },
+        "shares": {
+          "C>A": 0.076923,
+          "C>G": 0.104396,
+          "C>T": 0.307692,
+          "T>A": 0.093407,
+          "T>C": 0.285714,
+          "T>G": 0.131868
+        },
+        "c_to_a_share_ci95": [
+          0.046372,
+          0.124965
+        ],
+        "c_to_t_share_ci95": [
+          0.245192,
+          0.378143
+        ],
+        "cosine_similarity": 0.925939,
+        "cosine_ci95": [
+          0.786363,
+          0.979151
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 8,
+          "coding_C>A": 6,
+          "total_CA_class": 14,
+          "G>T_fraction": 0.571429,
+          "G>T_fraction_ci95": [
+            0.325906,
+            0.786192
+          ],
+          "G>T_to_C>A_ratio": 1.3333
+        }
+      }
+    },
+    "CMT93_Control": {
+      "run_count": 1,
+      "unique_snvs": 147,
+      "spectrum": {
+        "total_sbs": 147,
+        "counts": {
+          "C>A": 61,
+          "C>G": 1,
+          "C>T": 53,
+          "T>A": 26,
+          "T>C": 2,
+          "T>G": 4
+        },
+        "shares": {
+          "C>A": 0.414966,
+          "C>G": 0.006803,
+          "C>T": 0.360544,
+          "T>A": 0.176871,
+          "T>C": 0.013605,
+          "T>G": 0.027211
+        },
+        "c_to_a_share_ci95": [
+          0.338472,
+          0.495791
+        ],
+        "c_to_t_share_ci95": [
+          0.287388,
+          0.440803
+        ],
+        "cosine_similarity": 0.519078,
+        "cosine_ci95": [
+          0.338991,
+          0.686124
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 0,
+          "coding_C>A": 61,
+          "total_CA_class": 61,
+          "G>T_fraction": 0.0,
+          "G>T_fraction_ci95": [
+            0.0,
+            0.059244
+          ],
+          "G>T_to_C>A_ratio": 0.0
+        }
+      }
+    }
+  },
+  "audit2_clonal_spectra": {
+    "A": {
+      "unique_snvs": 5,
+      "variants": [
+        "Fn1:6833:G>C(2)",
+        "Hnrnpu:1544:A>C(2)",
+        "Hnrnpu:3151:G>T(2)",
+        "Npm1:576:G>T(4)",
+        "Ppia:529:G>T(3)"
+      ],
+      "spectrum": {
+        "total_sbs": 5,
+        "counts": {
+          "C>A": 3,
+          "C>G": 1,
+          "C>T": 0,
+          "T>A": 0,
+          "T>C": 0,
+          "T>G": 1
+        },
+        "shares": {
+          "C>A": 0.6,
+          "C>G": 0.2,
+          "C>T": 0.0,
+          "T>A": 0.0,
+          "T>C": 0.0,
+          "T>G": 0.2
+        },
+        "c_to_a_share_ci95": [
+          0.230724,
+          0.882379
+        ],
+        "c_to_t_share_ci95": [
+          0.0,
+          0.434482
+        ],
+        "cosine_similarity": 0.33963,
+        "cosine_ci95": [
+          0.145004,
+          0.4856
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 3,
+          "coding_C>A": 0,
+          "total_CA_class": 3,
+          "G>T_fraction": 1.0,
+          "G>T_fraction_ci95": [
+            0.438503,
+            1.0
+          ],
+          "G>T_to_C>A_ratio": "inf"
+        }
+      }
+    },
+    "B": {
+      "unique_snvs": 7,
+      "variants": [
+        "Aldoa:1191:G>T(7)",
+        "Eef2:2689:G>A(5)",
+        "H2-D1:1498:A>C(6)",
+        "Hsp90aa1:1248:C>T(4)",
+        "Hspa8:553:A>C(12)",
+        "Hspa8:556:G>A(12)",
+        "Rpl4:30:A>G(8)"
+      ],
+      "spectrum": {
+        "total_sbs": 7,
+        "counts": {
+          "C>A": 1,
+          "C>G": 0,
+          "C>T": 3,
+          "T>A": 0,
+          "T>C": 1,
+          "T>G": 2
+        },
+        "shares": {
+          "C>A": 0.142857,
+          "C>G": 0.0,
+          "C>T": 0.428571,
+          "T>A": 0.0,
+          "T>C": 0.142857,
+          "T>G": 0.285714
+        },
+        "c_to_a_share_ci95": [
+          0.02568,
+          0.513128
+        ],
+        "c_to_t_share_ci95": [
+          0.15822,
+          0.749542
+        ],
+        "cosine_similarity": 0.676207,
+        "cosine_ci95": [
+          0.283328,
+          0.895049
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 1,
+          "coding_C>A": 0,
+          "total_CA_class": 1,
+          "G>T_fraction": 1.0,
+          "G>T_fraction_ci95": [
+            0.206549,
+            1.0
+          ],
+          "G>T_to_C>A_ratio": "inf"
+        }
+      }
+    },
+    "C": {
+      "unique_snvs": 0,
+      "variants": [],
+      "spectrum": {
+        "total_sbs": 0,
+        "counts": {
+          "C>A": 0,
+          "C>G": 0,
+          "C>T": 0,
+          "T>A": 0,
+          "T>C": 0,
+          "T>G": 0
+        },
+        "shares": {
+          "C>A": 0.0,
+          "C>G": 0.0,
+          "C>T": 0.0,
+          "T>A": 0.0,
+          "T>C": 0.0,
+          "T>G": 0.0
+        },
+        "c_to_a_share_ci95": [
+          0.0,
+          0.0
+        ],
+        "c_to_t_share_ci95": [
+          0.0,
+          0.0
+        ],
+        "cosine_similarity": 0.0,
+        "cosine_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "strand_bias": {}
+    },
+    "Fourth": {
+      "unique_snvs": 16,
+      "variants": [
+        "Axin2:2094:A>G(6)",
+        "Axin2:2905:G>A(3)",
+        "Axin2:3703:G>A(7)",
+        "B2m:205:C>T(11)",
+        "Ctnnb1:2577:C>T(6)",
+        "Eef1a1:1242:G>A(14)",
+        "Eef2:1248:C>T(11)",
+        "H2-D1:734:C>T(9)",
+        "H2-D1:90:G>A(6)",
+        "Hnrnpk:1097:C>T(8)",
+        "Hsp90aa1:2018:G>C(11)",
+        "Hsp90ab1:2054:C>T(11)",
+        "Rps18:88:G>A(8)",
+        "Rps27a:664:C>T(8)",
+        "Rps8:244:T>G(2)",
+        "Tubb5:474:G>T(10)"
+      ],
+      "spectrum": {
+        "total_sbs": 16,
+        "counts": {
+          "C>A": 1,
+          "C>G": 1,
+          "C>T": 12,
+          "T>A": 0,
+          "T>C": 1,
+          "T>G": 1
+        },
+        "shares": {
+          "C>A": 0.0625,
+          "C>G": 0.0625,
+          "C>T": 0.75,
+          "T>A": 0.0,
+          "T>C": 0.0625,
+          "T>G": 0.0625
+        },
+        "c_to_a_share_ci95": [
+          0.011119,
+          0.283287
+        ],
+        "c_to_t_share_ci95": [
+          0.505017,
+          0.898179
+        ],
+        "cosine_similarity": 0.479162,
+        "cosine_ci95": [
+          0.254802,
+          0.699291
+        ]
+      },
+      "strand_bias": {
+        "expressed": {
+          "coding_G>T": 1,
+          "coding_C>A": 0,
+          "total_CA_class": 1,
+          "G>T_fraction": 1.0,
+          "G>T_fraction_ci95": [
+            0.206549,
+            1.0
+          ],
+          "G>T_to_C>A_ratio": "inf"
+        }
+      }
+    }
+  },
+  "audit3_expression": {
+    "A": {
+      "n_runs": 7,
+      "intestinal_mean_hk_ratio": 0.0009,
+      "mesenchymal_mean_hk_ratio": 0.1905,
+      "intestinal_mean_kpm": 0.12,
+      "mesenchymal_mean_kpm": 28.26,
+      "per_gene": {
+        "Actb": {
+          "mean_kpm": 166.987,
+          "mean_hk_ratio": 1.1513
+        },
+        "Axin2": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Cdh17": {
+          "mean_kpm": 0.058,
+          "mean_hk_ratio": 0.0005
+        },
+        "Col1a1": {
+          "mean_kpm": 3.799,
+          "mean_hk_ratio": 0.0272
+        },
+        "Col1a2": {
+          "mean_kpm": 2.947,
+          "mean_hk_ratio": 0.021
+        },
+        "Dcn": {
+          "mean_kpm": 14.027,
+          "mean_hk_ratio": 0.1005
+        },
+        "Epcam": {
+          "mean_kpm": 0.152,
+          "mean_hk_ratio": 0.0009
+        },
+        "Fn1": {
+          "mean_kpm": 18.513,
+          "mean_hk_ratio": 0.1325
+        },
+        "Gapdh": {
+          "mean_kpm": 385.204,
+          "mean_hk_ratio": 2.4696
+        },
+        "Gpa33": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Hnf4a": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Hprt": {
+          "mean_kpm": 10.746,
+          "mean_hk_ratio": 0.0696
+        },
+        "Lgals4": {
+          "mean_kpm": 0.589,
+          "mean_hk_ratio": 0.0044
+        },
+        "Rpl13a": {
+          "mean_kpm": 144.806,
+          "mean_hk_ratio": 0.9549
+        },
+        "Thy1": {
+          "mean_kpm": 1.858,
+          "mean_hk_ratio": 0.0155
+        },
+        "Vil1": {
+          "mean_kpm": 0.058,
+          "mean_hk_ratio": 0.0005
+        },
+        "Vim": {
+          "mean_kpm": 128.444,
+          "mean_hk_ratio": 0.8462
+        }
+      }
+    },
+    "B": {
+      "n_runs": 15,
+      "intestinal_mean_hk_ratio": 0.001,
+      "mesenchymal_mean_hk_ratio": 0.2752,
+      "intestinal_mean_kpm": 0.2,
+      "mesenchymal_mean_kpm": 34.66,
+      "per_gene": {
+        "Actb": {
+          "mean_kpm": 140.39,
+          "mean_hk_ratio": 1.0679
+        },
+        "Axin2": {
+          "mean_kpm": 0.049,
+          "mean_hk_ratio": 0.0003
+        },
+        "Cdh17": {
+          "mean_kpm": 0.059,
+          "mean_hk_ratio": 0.0003
+        },
+        "Col1a1": {
+          "mean_kpm": 14.14,
+          "mean_hk_ratio": 0.0952
+        },
+        "Col1a2": {
+          "mean_kpm": 15.299,
+          "mean_hk_ratio": 0.1068
+        },
+        "Dcn": {
+          "mean_kpm": 11.767,
+          "mean_hk_ratio": 0.099
+        },
+        "Epcam": {
+          "mean_kpm": 0.132,
+          "mean_hk_ratio": 0.0006
+        },
+        "Fn1": {
+          "mean_kpm": 10.549,
+          "mean_hk_ratio": 0.0865
+        },
+        "Gapdh": {
+          "mean_kpm": 242.27,
+          "mean_hk_ratio": 1.9333
+        },
+        "Gpa33": {
+          "mean_kpm": 0.073,
+          "mean_hk_ratio": 0.0004
+        },
+        "Hnf4a": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Hprt": {
+          "mean_kpm": 8.697,
+          "mean_hk_ratio": 0.0708
+        },
+        "Lgals4": {
+          "mean_kpm": 1.044,
+          "mean_hk_ratio": 0.0054
+        },
+        "Rpl13a": {
+          "mean_kpm": 156.153,
+          "mean_hk_ratio": 1.121
+        },
+        "Thy1": {
+          "mean_kpm": 3.572,
+          "mean_hk_ratio": 0.0259
+        },
+        "Vil1": {
+          "mean_kpm": 0.043,
+          "mean_hk_ratio": 0.0002
+        },
+        "Vim": {
+          "mean_kpm": 152.629,
+          "mean_hk_ratio": 1.2375
+        }
+      }
+    },
+    "Fourth_Study1": {
+      "n_runs": 9,
+      "intestinal_mean_hk_ratio": 0.0365,
+      "mesenchymal_mean_hk_ratio": 0.0328,
+      "intestinal_mean_kpm": 6.2,
+      "mesenchymal_mean_kpm": 5.18,
+      "per_gene": {
+        "Actb": {
+          "mean_kpm": 107.469,
+          "mean_hk_ratio": 0.6373
+        },
+        "Axin2": {
+          "mean_kpm": 11.928,
+          "mean_hk_ratio": 0.068
+        },
+        "Cdh17": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Col1a1": {
+          "mean_kpm": 4.461,
+          "mean_hk_ratio": 0.03
+        },
+        "Col1a2": {
+          "mean_kpm": 3.437,
+          "mean_hk_ratio": 0.0224
+        },
+        "Dcn": {
+          "mean_kpm": 0.435,
+          "mean_hk_ratio": 0.0035
+        },
+        "Epcam": {
+          "mean_kpm": 25.498,
+          "mean_hk_ratio": 0.1491
+        },
+        "Fn1": {
+          "mean_kpm": 2.771,
+          "mean_hk_ratio": 0.0179
+        },
+        "Gapdh": {
+          "mean_kpm": 291.157,
+          "mean_hk_ratio": 1.6384
+        },
+        "Gpa33": {
+          "mean_kpm": 5.67,
+          "mean_hk_ratio": 0.0364
+        },
+        "Hnf4a": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Hprt": {
+          "mean_kpm": 7.908,
+          "mean_hk_ratio": 0.0482
+        },
+        "Lgals4": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Rpl13a": {
+          "mean_kpm": 286.505,
+          "mean_hk_ratio": 1.6267
+        },
+        "Thy1": {
+          "mean_kpm": 3.815,
+          "mean_hk_ratio": 0.0237
+        },
+        "Vil1": {
+          "mean_kpm": 0.273,
+          "mean_hk_ratio": 0.0018
+        },
+        "Vim": {
+          "mean_kpm": 16.132,
+          "mean_hk_ratio": 0.0995
+        }
+      }
+    },
+    "Fourth_Study2": {
+      "n_runs": 5,
+      "intestinal_mean_hk_ratio": 0.0353,
+      "mesenchymal_mean_hk_ratio": 0.0273,
+      "intestinal_mean_kpm": 2.86,
+      "mesenchymal_mean_kpm": 2.26,
+      "per_gene": {
+        "Actb": {
+          "mean_kpm": 74.876,
+          "mean_hk_ratio": 0.9323
+        },
+        "Axin2": {
+          "mean_kpm": 6.651,
+          "mean_hk_ratio": 0.0827
+        },
+        "Cdh17": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Col1a1": {
+          "mean_kpm": 3.548,
+          "mean_hk_ratio": 0.0412
+        },
+        "Col1a2": {
+          "mean_kpm": 2.527,
+          "mean_hk_ratio": 0.0314
+        },
+        "Dcn": {
+          "mean_kpm": 0.21,
+          "mean_hk_ratio": 0.0035
+        },
+        "Epcam": {
+          "mean_kpm": 8.988,
+          "mean_hk_ratio": 0.1095
+        },
+        "Fn1": {
+          "mean_kpm": 2.755,
+          "mean_hk_ratio": 0.033
+        },
+        "Gapdh": {
+          "mean_kpm": 103.647,
+          "mean_hk_ratio": 1.2857
+        },
+        "Gpa33": {
+          "mean_kpm": 4.358,
+          "mean_hk_ratio": 0.0544
+        },
+        "Hnf4a": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Hprt": {
+          "mean_kpm": 13.984,
+          "mean_hk_ratio": 0.1801
+        },
+        "Lgals4": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Rpl13a": {
+          "mean_kpm": 269.436,
+          "mean_hk_ratio": 3.6482
+        },
+        "Thy1": {
+          "mean_kpm": 0.404,
+          "mean_hk_ratio": 0.004
+        },
+        "Vil1": {
+          "mean_kpm": 0.016,
+          "mean_hk_ratio": 0.0003
+        },
+        "Vim": {
+          "mean_kpm": 4.128,
+          "mean_hk_ratio": 0.0507
+        }
+      }
+    },
+    "CMT93_Control": {
+      "n_runs": 1,
+      "intestinal_mean_hk_ratio": 0.0272,
+      "mesenchymal_mean_hk_ratio": 0.1053,
+      "intestinal_mean_kpm": 4.05,
+      "mesenchymal_mean_kpm": 15.68,
+      "per_gene": {
+        "Actb": {
+          "mean_kpm": 142.385,
+          "mean_hk_ratio": 0.9566
+        },
+        "Axin2": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Cdh17": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Col1a1": {
+          "mean_kpm": 0.213,
+          "mean_hk_ratio": 0.0014
+        },
+        "Col1a2": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Dcn": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Epcam": {
+          "mean_kpm": 18.345,
+          "mean_hk_ratio": 0.1233
+        },
+        "Fn1": {
+          "mean_kpm": 23.038,
+          "mean_hk_ratio": 0.1548
+        },
+        "Gapdh": {
+          "mean_kpm": 491.68,
+          "mean_hk_ratio": 3.3035
+        },
+        "Gpa33": {
+          "mean_kpm": 3.413,
+          "mean_hk_ratio": 0.0229
+        },
+        "Hnf4a": {
+          "mean_kpm": 1.92,
+          "mean_hk_ratio": 0.0129
+        },
+        "Hprt": {
+          "mean_kpm": 20.691,
+          "mean_hk_ratio": 0.139
+        },
+        "Lgals4": {
+          "mean_kpm": 4.693,
+          "mean_hk_ratio": 0.0315
+        },
+        "Rpl13a": {
+          "mean_kpm": 155.29,
+          "mean_hk_ratio": 1.0434
+        },
+        "Thy1": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Vil1": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Vim": {
+          "mean_kpm": 70.819,
+          "mean_hk_ratio": 0.4758
+        }
+      }
+    },
+    "Unassigned_Mouse": {
+      "n_runs": 4,
+      "intestinal_mean_hk_ratio": 0.0039,
+      "mesenchymal_mean_hk_ratio": 0.3835,
+      "intestinal_mean_kpm": 0.56,
+      "mesenchymal_mean_kpm": 12.25,
+      "per_gene": {
+        "Actb": {
+          "mean_kpm": 167.64,
+          "mean_hk_ratio": 2.3467
+        },
+        "Axin2": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Cdh17": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Col1a1": {
+          "mean_kpm": 0.993,
+          "mean_hk_ratio": 0.1167
+        },
+        "Col1a2": {
+          "mean_kpm": 3.117,
+          "mean_hk_ratio": 0.2695
+        },
+        "Dcn": {
+          "mean_kpm": 1.189,
+          "mean_hk_ratio": 0.2577
+        },
+        "Epcam": {
+          "mean_kpm": 2.399,
+          "mean_hk_ratio": 0.0164
+        },
+        "Fn1": {
+          "mean_kpm": 7.509,
+          "mean_hk_ratio": 0.1171
+        },
+        "Gapdh": {
+          "mean_kpm": 94.105,
+          "mean_hk_ratio": 0.6952
+        },
+        "Gpa33": {
+          "mean_kpm": 1.532,
+          "mean_hk_ratio": 0.0105
+        },
+        "Hnf4a": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Hprt": {
+          "mean_kpm": 4.052,
+          "mean_hk_ratio": 0.0471
+        },
+        "Lgals4": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Rpl13a": {
+          "mean_kpm": 86.739,
+          "mean_hk_ratio": 4.3694
+        },
+        "Thy1": {
+          "mean_kpm": 0.353,
+          "mean_hk_ratio": 0.1054
+        },
+        "Vil1": {
+          "mean_kpm": 0.0,
+          "mean_hk_ratio": 0.0
+        },
+        "Vim": {
+          "mean_kpm": 60.312,
+          "mean_hk_ratio": 1.4344
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# Raw sequencing slices / large downloads (keep compact manifests tracked)
+data/raw_slices/
+data/slices/
+data/*.fastq
+data/*.fastq.gz
+data/*.fq
+data/*.fq.gz
+data/*.fasta
+data/*.fa
+data/*.bam
+data/*.cram
+data/*.sra
+data/*.tmp
+
+# Compiled C++ binaries & build artifacts
+bin/
+*.o
+*.dSYM/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# macOS
+.DS_Store

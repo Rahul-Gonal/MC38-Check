@@ -1,0 +1,246 @@
+{
+  "k": 27,
+  "selection_rule": "non_circular_cds_unique_27mers_max_200_per_gene",
+  "genes": {
+    "Epcam": {
+      "group": "intestinal_epithelial",
+      "accession": "NM_008532.2",
+      "gene_id": "17075",
+      "mrna_len": 2061,
+      "cds_len": 948,
+      "unique_candidate_kmers": 907,
+      "panel_probes": 200
+    },
+    "Gpa33": {
+      "group": "intestinal_epithelial",
+      "accession": "NM_021610.2",
+      "gene_id": "59290",
+      "mrna_len": 2546,
+      "cds_len": 960,
+      "unique_candidate_kmers": 933,
+      "panel_probes": 200
+    },
+    "Axin2": {
+      "group": "intestinal_epithelial",
+      "accession": "NM_015732.4",
+      "gene_id": "12006",
+      "mrna_len": 4279,
+      "cds_len": 2523,
+      "unique_candidate_kmers": 2401,
+      "panel_probes": 200
+    },
+    "Vil1": {
+      "group": "intestinal_epithelial",
+      "accession": "NM_009509.2",
+      "gene_id": "22349",
+      "mrna_len": 3117,
+      "cds_len": 2484,
+      "unique_candidate_kmers": 2404,
+      "panel_probes": 200
+    },
+    "Cdh17": {
+      "group": "intestinal_epithelial",
+      "accession": "NM_019753.4",
+      "gene_id": "12557",
+      "mrna_len": 3475,
+      "cds_len": 2484,
+      "unique_candidate_kmers": 2365,
+      "panel_probes": 200
+    },
+    "Lgals4": {
+      "group": "intestinal_epithelial",
+      "accession": "NM_010706.3",
+      "gene_id": "16855",
+      "mrna_len": 1099,
+      "cds_len": 981,
+      "unique_candidate_kmers": 932,
+      "panel_probes": 200
+    },
+    "Hnf4a": {
+      "group": "intestinal_epithelial",
+      "accession": "NM_008261.3",
+      "gene_id": "15378",
+      "mrna_len": 4391,
+      "cds_len": 1425,
+      "unique_candidate_kmers": 1384,
+      "panel_probes": 200
+    },
+    "Actb": {
+      "group": "housekeeping",
+      "accession": "NM_007393.5",
+      "gene_id": "11461",
+      "mrna_len": 1935,
+      "cds_len": 1128,
+      "unique_candidate_kmers": 1080,
+      "panel_probes": 200
+    },
+    "Gapdh": {
+      "group": "housekeeping",
+      "accession": "NM_001289726.2",
+      "gene_id": "14433",
+      "mrna_len": 1297,
+      "cds_len": 1080,
+      "unique_candidate_kmers": 1032,
+      "panel_probes": 200
+    },
+    "Hprt": {
+      "group": "housekeeping",
+      "accession": "NM_013556.2",
+      "gene_id": "15452",
+      "mrna_len": 1349,
+      "cds_len": 657,
+      "unique_candidate_kmers": 609,
+      "panel_probes": 200
+    },
+    "Rpl13a": {
+      "group": "housekeeping",
+      "accession": "NM_009438.5",
+      "gene_id": "22121",
+      "mrna_len": 1039,
+      "cds_len": 612,
+      "unique_candidate_kmers": 582,
+      "panel_probes": 200
+    },
+    "Col1a1": {
+      "group": "mesenchymal_sarcoma",
+      "accession": "NM_007742.4",
+      "gene_id": "12842",
+      "mrna_len": 5946,
+      "cds_len": 4362,
+      "unique_candidate_kmers": 3950,
+      "panel_probes": 200
+    },
+    "Col1a2": {
+      "group": "mesenchymal_sarcoma",
+      "accession": "NM_007743.3",
+      "gene_id": "12843",
+      "mrna_len": 5222,
+      "cds_len": 4119,
+      "unique_candidate_kmers": 3887,
+      "panel_probes": 200
+    },
+    "Vim": {
+      "group": "mesenchymal_sarcoma",
+      "accession": "NM_011701.4",
+      "gene_id": "22352",
+      "mrna_len": 1834,
+      "cds_len": 1401,
+      "unique_candidate_kmers": 1375,
+      "panel_probes": 200
+    },
+    "Fn1": {
+      "group": "mesenchymal_sarcoma",
+      "accession": "NM_010233.2",
+      "gene_id": "14268",
+      "mrna_len": 8425,
+      "cds_len": 7434,
+      "unique_candidate_kmers": 7366,
+      "panel_probes": 200
+    },
+    "Thy1": {
+      "group": "mesenchymal_sarcoma",
+      "accession": "NM_009382.3",
+      "gene_id": "21838",
+      "mrna_len": 1753,
+      "cds_len": 489,
+      "unique_candidate_kmers": 456,
+      "panel_probes": 200
+    },
+    "Dcn": {
+      "group": "mesenchymal_sarcoma",
+      "accession": "NM_001190451.2",
+      "gene_id": "13179",
+      "mrna_len": 1902,
+      "cds_len": 1065,
+      "unique_candidate_kmers": 1013,
+      "panel_probes": 200
+    }
+  },
+  "driver_references": {
+    "Ptpn11": {
+      "accession": "NM_011202.3",
+      "gene_id": "19247",
+      "mrna_len": 5628,
+      "cds_len": 1794
+    },
+    "Kras": {
+      "accession": "NM_021284.7",
+      "gene_id": "16653",
+      "mrna_len": 4674,
+      "cds_len": 567
+    },
+    "Trp53": {
+      "accession": "NM_011640.4",
+      "gene_id": "22059",
+      "mrna_len": 1728,
+      "cds_len": 1173
+    },
+    "Apc": {
+      "accession": "NM_001402740.1",
+      "gene_id": "11789",
+      "mrna_len": 12380,
+      "cds_len": 8559
+    },
+    "Rpa1": {
+      "accession": "NM_001164223.1",
+      "gene_id": "68275",
+      "mrna_len": 3121,
+      "cds_len": 1935
+    },
+    "Adpgk": {
+      "accession": "NM_028121.2",
+      "gene_id": "72141",
+      "mrna_len": 2499,
+      "cds_len": 1491
+    },
+    "Rpl18": {
+      "accession": "NM_009077.3",
+      "gene_id": "19899",
+      "mrna_len": 646,
+      "cds_len": 567
+    },
+    "Dpagt1": {
+      "accession": "NM_007875.3",
+      "gene_id": "13478",
+      "mrna_len": 2230,
+      "cds_len": 1233
+    },
+    "Reps1": {
+      "accession": "NM_009048.3",
+      "gene_id": "19707",
+      "mrna_len": 2991,
+      "cds_len": 2388
+    },
+    "Irgq": {
+      "accession": "NM_153134.3",
+      "gene_id": "210146",
+      "mrna_len": 6159,
+      "cds_len": 1752
+    },
+    "Smad4": {
+      "accession": "NM_008540.3",
+      "gene_id": "17128",
+      "mrna_len": 7614,
+      "cds_len": 1656
+    },
+    "Ctnnb1": {
+      "accession": "NM_007614.4",
+      "gene_id": "12387",
+      "mrna_len": 3535,
+      "cds_len": 2346
+    },
+    "Braf": {
+      "accession": "NM_139294.5",
+      "gene_id": "109880",
+      "mrna_len": 9728,
+      "cds_len": 2415
+    },
+    "Pik3ca": {
+      "accession": "NM_008839.3",
+      "gene_id": "18706",
+      "mrna_len": 6987,
+      "cds_len": 3207
+    }
+  },
+  "total_expression_probes": 3400
+}

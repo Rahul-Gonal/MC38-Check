@@ -1,0 +1,206 @@
+[
+  {
+    "marker_id": "Ptpn11_G503V",
+    "group": "Tumor_A",
+    "sequence": "TCCCAGAGGTCGGTGATGGTCCAGACA",
+    "source": "SHP2 G503V (597aa isoform codon 507, Wang 2021)"
+  },
+  {
+    "marker_id": "Adpgk_R304M",
+    "group": "Tumor_A",
+    "sequence": "AGTATGACCAACATGGAGCTCATGAGC",
+    "source": "Adpgk R304M neoantigen (Yadav 2014 / Schr\u00f6rs 2023)"
+  },
+  {
+    "marker_id": "Rpl18_Q125R",
+    "group": "Tumor_A",
+    "sequence": "CTCACCTTTGACCGGCTGGCCCTGGAG",
+    "source": "Rpl18 Q125R neoantigen (Hos 2019)"
+  },
+  {
+    "marker_id": "Dpagt1_V213L",
+    "group": "Tumor_A",
+    "sequence": "TGTCTTCAACCTGTTGGAACTGGAAGG",
+    "source": "Dpagt1 V213L neoantigen (Yadav 2014)"
+  },
+  {
+    "marker_id": "Reps1_P45A",
+    "group": "Tumor_A",
+    "sequence": "GGCCGCGCAGCTGGCCAACGACGTGGT",
+    "source": "Reps1 P45A neoantigen (Yadav 2014)"
+  },
+  {
+    "marker_id": "Kras_G13R",
+    "group": "Tumor_C",
+    "sequence": "GGTTGGAGCTGGTCGCGTAGGCAAGAG",
+    "source": "KRAS G13R driver (Agalioti 2017)"
+  },
+  {
+    "marker_id": "Npm1_576_T",
+    "group": "Tumor_A",
+    "sequence": "TGGACAGCATCTATTAGCTGTAGAGGA",
+    "source": "Tumor_A marker from SRR37568563"
+  },
+  {
+    "marker_id": "Ppia_529_T",
+    "group": "Tumor_A",
+    "sequence": "ATTTCCGACTGTGTACAGCTCTAATTT",
+    "source": "Tumor_A marker from SRR37568563"
+  },
+  {
+    "marker_id": "Hnrnpu_3151_T",
+    "group": "Tumor_A",
+    "sequence": "AGACTGCCTGCCGTGTAATAGTGGACG",
+    "source": "Tumor_A marker from SRR37568563"
+  },
+  {
+    "marker_id": "B2m_240_A",
+    "group": "Tumor_A",
+    "sequence": "TGCTGAAGAACGGAAAAAAAATTCCTA",
+    "source": "Tumor_A marker from SRR37568563"
+  },
+  {
+    "marker_id": "Srsf2_491_T",
+    "group": "Tumor_A",
+    "sequence": "CCGCCACCCCGTCTGTACGGCGGCGGC",
+    "source": "Tumor_A marker from SRR37568563"
+  },
+  {
+    "marker_id": "Rplp1_363_C",
+    "group": "Tumor_A",
+    "sequence": "GAGGAGAAGAAAGCGGAGGCAAAGAAG",
+    "source": "Tumor_A marker from SRR37568563"
+  },
+  {
+    "marker_id": "Hspa8_553_C",
+    "group": "Tumor_B",
+    "sequence": "GCGACAGGCAACACAAAATGCTGGAAC",
+    "source": "Tumor_B marker from DRR1118894"
+  },
+  {
+    "marker_id": "Aldoa_1191_T",
+    "group": "Tumor_B",
+    "sequence": "ACAAGTGCCCCCTTCTGAAGCCATGGG",
+    "source": "Tumor_B marker from SRR39727630"
+  },
+  {
+    "marker_id": "H2-D1_1498_C",
+    "group": "Tumor_B",
+    "sequence": "CACATGGTGGCTCCCAACCATCTGTAA",
+    "source": "Tumor_B marker from SRR39727630"
+  },
+  {
+    "marker_id": "Hsp90aa1_1248_T",
+    "group": "Tumor_B",
+    "sequence": "TCTGAGGATCTCCTTCTAAATATTTCC",
+    "source": "Tumor_B marker from DRR1118894"
+  },
+  {
+    "marker_id": "Eef2_2689_A",
+    "group": "Tumor_B",
+    "sequence": "CATGCTGCACAGTACCCACCCATCAGA",
+    "source": "Tumor_B marker from SRR39727630"
+  },
+  {
+    "marker_id": "Eef2_2005_T",
+    "group": "Tumor_B",
+    "sequence": "AAAGTATGAGTGGTACGTTGCTGAAGC",
+    "source": "Tumor_B marker from DRR1118894"
+  },
+  {
+    "marker_id": "Rpl4_30_G",
+    "group": "Tumor_B",
+    "sequence": "CAGCCGGGTAGAGGGGAGCGTGGCCTT",
+    "source": "Tumor_B marker from SRR39727630"
+  },
+  {
+    "marker_id": "Trp53_847_T",
+    "group": "Tumor_B",
+    "sequence": "GGGGGCATGAACCTCCGACCTATCCTT",
+    "source": "Tumor_B marker from DRR1118894"
+  },
+  {
+    "marker_id": "Eef1a1_1242_A",
+    "group": "Fourth",
+    "sequence": "GCAAGTTTGCTGAACTTAAAGAAAAGA",
+    "source": "Fourth tumor marker from SRR13594944"
+  },
+  {
+    "marker_id": "Eef2_1248_T",
+    "group": "Fourth",
+    "sequence": "TTAAGAGCTGCGATCCCAAAGGCCCAC",
+    "source": "Fourth tumor marker from SRR13594944"
+  },
+  {
+    "marker_id": "Hsp90aa1_2018_C",
+    "group": "Fourth",
+    "sequence": "GCAAAAGGCAGAGCCTGACAAGAATGA",
+    "source": "Fourth tumor marker from SRR13594944"
+  },
+  {
+    "marker_id": "Hsp90ab1_2054_T",
+    "group": "Fourth",
+    "sequence": "AAGCTGTCAAGGATCTGGTGGTGCTGC",
+    "source": "Fourth tumor marker from SRR13594944"
+  },
+  {
+    "marker_id": "B2m_205_T",
+    "group": "Fourth",
+    "sequence": "AACACAGTTCCACTCGCCTCACATTGA",
+    "source": "Fourth tumor marker from SRR36390740"
+  },
+  {
+    "marker_id": "Hnrnpk_1097_T",
+    "group": "Fourth",
+    "sequence": "GCGTCCCATGCCTTCTTCTAGAAGAGA",
+    "source": "Fourth tumor marker from SRR36390740"
+  },
+  {
+    "marker_id": "Rps18_88_A",
+    "group": "Fourth",
+    "sequence": "GCACATTTTGCGAATACTCAACACCAA",
+    "source": "Fourth tumor marker from SRR13594944"
+  },
+  {
+    "marker_id": "Rps27a_664_T",
+    "group": "Fourth",
+    "sequence": "GTCTGACTTACTGTTTCAACAAACCAG",
+    "source": "Fourth tumor marker from SRR36390740"
+  },
+  {
+    "marker_id": "Axin2_3703_A",
+    "group": "Fourth",
+    "sequence": "CCTTGTGGTTCAAACTTCTTCTGCCTC",
+    "source": "Fourth tumor marker from SRR13594944"
+  },
+  {
+    "marker_id": "Ctnnb1_2577_T",
+    "group": "Fourth",
+    "sequence": "AAGCTTATAAAAGTCAGTGTGGGTGAA",
+    "source": "Fourth tumor marker from SRR36390740"
+  },
+  {
+    "marker_id": "Trp53_901_T",
+    "group": "Fourth",
+    "sequence": "GGGAACCTTCTGGTACGGGACAGCTTT",
+    "source": "Fourth tumor marker from SRR13594948"
+  },
+  {
+    "marker_id": "Rpa1_edit_2350_G",
+    "group": "Shared_Editing",
+    "sequence": "TCAAACAGAAATTGTGTCACAAGTCAT",
+    "source": "Rpa1 A>G editing site (SRR13594946)"
+  },
+  {
+    "marker_id": "Rpa1_edit_2781_G",
+    "group": "Shared_Editing",
+    "sequence": "GGTCAGTTACTTGGGACACAATCCCTG",
+    "source": "Rpa1 A>G editing site (SRR13594947)"
+  },
+  {
+    "marker_id": "Rpa1_edit_2787_G",
+    "group": "Shared_Editing",
+    "sequence": "TTACTTGAGACACGATCCCTGTTTGAA",
+    "source": "Rpa1 A>G editing site (SRR39727630)"
+  }
+]

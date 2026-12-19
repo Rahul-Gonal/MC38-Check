@@ -1,0 +1,332 @@
+{
+  "grcm39": {
+    "accession": "GCF_000001635.27",
+    "uid": "7358741",
+    "assembly_name": "GRCm39",
+    "organism": "Mus musculus (house mouse)",
+    "taxid": "10090",
+    "assembly_status": "Chromosome",
+    "release_date": "2020/07/21 00:00",
+    "genbank_accession": "GCA_000001635.9",
+    "refseq_accession": "GCF_000001635.27",
+    "ftp_path_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/GCF_000001635.27_GRCm39"
+  },
+  "cellosaurus_mc38": {
+    "accession": "CVCL_B288",
+    "names": [
+      "MC-38",
+      "MCA-38",
+      "MCA 38",
+      "MCA38",
+      "MC38",
+      "MC-38 B/6",
+      "Mouse Colon 38",
+      "Murine Carcinoma-38",
+      "Colon-38",
+      "Colon 38",
+      "Colon38",
+      "C38"
+    ],
+    "category": "Cancer cell line",
+    "sex": "Female",
+    "species": [
+      null
+    ],
+    "diseases": [
+      null
+    ],
+    "comments": [
+      {
+        "category": "Caution",
+        "value": "The authors of PubMed=25434994 indicate that they have sequenced the mitochondrial genome of the 'rat' cell line MCA38. Their submitted DNA sequence (KM820832.1) is indeed a rat sequence but is labelled as originating from 'rat isolate 406'"
+      },
+      {
+        "category": "Miscellaneous",
+        "value": "Comparative analysis of MC38 cells obtained from Kerafast (MC38-K) and from Leiden University Medical Center (MC38-L) shows major differences in term of mutations and mRNA expression (PubMed=36969213)"
+      }
+    ],
+    "str_marker_count": 2,
+    "str_markers": {
+      "marker-list": [
+        {
+          "conflict": "false",
+          "id": "Mouse STR 1-1",
+          "marker-data-list": [
+            {
+              "marker-alleles": "15,16,17"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 1-2",
+          "marker-data-list": [
+            {
+              "marker-alleles": "18,19,20"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 11-2",
+          "marker-data-list": [
+            {
+              "marker-alleles": "16"
+            }
+          ]
+        },
+        {
+          "conflict": "true",
+          "id": "Mouse STR 12-1",
+          "marker-data-list": [
+            {
+              "marker-alleles": "16,17,18",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "SCC172",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Millipore",
+                    "url": "https://www.merckmillipore.com/catalogue/item/SCC172"
+                  }
+                }
+              ]
+            },
+            {
+              "marker-alleles": "17",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "YC-A002",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Ubigene",
+                    "url": "https://www.ubigene.us/product/?cate=0&mykeyword=YC-A002"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 13-1",
+          "marker-data-list": [
+            {
+              "marker-alleles": "17"
+            }
+          ]
+        },
+        {
+          "conflict": "true",
+          "id": "Mouse STR 15-3",
+          "marker-data-list": [
+            {
+              "marker-alleles": "22.3",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "SCC172",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Millipore",
+                    "url": "https://www.merckmillipore.com/catalogue/item/SCC172"
+                  }
+                }
+              ]
+            },
+            {
+              "marker-alleles": "22.3,23.3",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "YC-A002",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Ubigene",
+                    "url": "https://www.ubigene.us/product/?cate=0&mykeyword=YC-A002"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 17-2",
+          "marker-data-list": [
+            {
+              "marker-alleles": "15,16"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 18-3",
+          "marker-data-list": [
+            {
+              "marker-alleles": "15,16"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 19-2",
+          "marker-data-list": [
+            {
+              "marker-alleles": "13"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 2-1",
+          "marker-data-list": [
+            {
+              "marker-alleles": "16"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 3-2",
+          "marker-data-list": [
+            {
+              "marker-alleles": "14,15"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 4-2",
+          "marker-data-list": [
+            {
+              "marker-alleles": "20.3"
+            }
+          ]
+        },
+        {
+          "conflict": "true",
+          "id": "Mouse STR 5-5",
+          "marker-data-list": [
+            {
+              "marker-alleles": "16,17",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "YC-A002",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Ubigene",
+                    "url": "https://www.ubigene.us/product/?cate=0&mykeyword=YC-A002"
+                  }
+                }
+              ]
+            },
+            {
+              "marker-alleles": "17",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "SCC172",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Millipore",
+                    "url": "https://www.merckmillipore.com/catalogue/item/SCC172"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "conflict": "true",
+          "id": "Mouse STR 6-4",
+          "marker-data-list": [
+            {
+              "marker-alleles": "17,18",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "SCC172",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Millipore",
+                    "url": "https://www.merckmillipore.com/catalogue/item/SCC172"
+                  }
+                }
+              ]
+            },
+            {
+              "marker-alleles": "18",
+              "source-list": [
+                {
+                  "xref": {
+                    "accession": "YC-A002",
+                    "category": "Cell line collections (Providers)",
+                    "database": "Ubigene",
+                    "url": "https://www.ubigene.us/product/?cate=0&mykeyword=YC-A002"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 6-7",
+          "marker-data-list": [
+            {
+              "marker-alleles": "15,16"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 7-1",
+          "marker-data-list": [
+            {
+              "marker-alleles": "26.2"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR 8-1",
+          "marker-data-list": [
+            {
+              "marker-alleles": "16"
+            }
+          ]
+        },
+        {
+          "conflict": "false",
+          "id": "Mouse STR X-1",
+          "marker-data-list": [
+            {
+              "marker-alleles": "27"
+            }
+          ]
+        }
+      ],
+      "source-list": [
+        {
+          "xref": {
+            "accession": "YC-A002",
+            "category": "Cell line collections (Providers)",
+            "database": "Ubigene",
+            "url": "https://www.ubigene.us/product/?cate=0&mykeyword=YC-A002"
+          }
+        },
+        {
+          "xref": {
+            "accession": "SCC172",
+            "category": "Cell line collections (Providers)",
+            "database": "Millipore",
+            "url": "https://www.merckmillipore.com/catalogue/item/SCC172"
+          }
+        }
+      ]
+    }
+  },
+  "cohort_summary": {
+    "total_sra_hits_2024_2026": 4214,
+    "fetched_cohort_uids": 900,
+    "manifest_total_runs": 333,
+    "manifest_2024_2026_bioprojects": 89
+  }
+}

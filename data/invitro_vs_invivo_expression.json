@@ -1,0 +1,148 @@
+{
+  "notes": "Context labels verified from full NCBI SRA XML attributes (data/pilot_sra_xml_full.json). SRR39242170 is flagged separately as in_vivo_TAM_flag ('Tumor-associated macrophages, BCG treated, MC38 model'). Values are mean ratios to housekeeping median KPM (Actb, Gapdh, Hprt, Rpl13a).",
+  "groups": {
+    "A__in_vitro": {
+      "group": "A",
+      "context": "in_vitro",
+      "n_runs": 3,
+      "runs": ["SRR37369568", "SRR37568563", "SRR37848866"],
+      "intestinal_mean_hk_ratio": 0.0010,
+      "mesenchymal_mean_hk_ratio": 0.2010,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.000, "Gpa33": 0.000, "Axin2": 0.000,
+        "Col1a1": 0.024, "Col1a2": 0.012, "Vim": 1.000, "Fn1": 0.121, "Thy1": 0.006, "Dcn": 0.043
+      }
+    },
+    "A__in_vivo": {
+      "group": "A",
+      "context": "in_vivo",
+      "n_runs": 3,
+      "runs": ["ERR17690381", "SRR39048752", "SRR40302044"],
+      "intestinal_mean_hk_ratio": 0.0006,
+      "mesenchymal_mean_hk_ratio": 0.1996,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.002, "Gpa33": 0.000, "Axin2": 0.000,
+        "Col1a1": 0.036, "Col1a2": 0.032, "Vim": 0.772, "Fn1": 0.176, "Thy1": 0.011, "Dcn": 0.172
+      }
+    },
+    "A__in_vivo_TAM_flag": {
+      "group": "A",
+      "context": "in_vivo_TAM_flag",
+      "n_runs": 1,
+      "runs": ["SRR39242170"],
+      "intestinal_mean_hk_ratio": 0.0014,
+      "mesenchymal_mean_hk_ratio": 0.1314,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.000, "Gpa33": 0.000, "Axin2": 0.000,
+        "Col1a1": 0.009, "Col1a2": 0.017, "Vim": 0.609, "Fn1": 0.036, "Thy1": 0.059, "Dcn": 0.059
+      }
+    },
+    "B__in_vitro": {
+      "group": "B",
+      "context": "in_vitro",
+      "n_runs": 6,
+      "runs": ["DRR991593", "SRR31370619", "SRR37543292", "SRR37655217", "SRR37846107", "SRR39727630"],
+      "intestinal_mean_hk_ratio": 0.0001,
+      "mesenchymal_mean_hk_ratio": 0.2073,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.000, "Gpa33": 0.000, "Axin2": 0.000,
+        "Col1a1": 0.012, "Col1a2": 0.055, "Vim": 1.091, "Fn1": 0.062, "Thy1": 0.000, "Dcn": 0.024
+      }
+    },
+    "B__in_vivo": {
+      "group": "B",
+      "context": "in_vivo",
+      "n_runs": 9,
+      "runs": ["DRR994816", "DRR1029859", "DRR1118894", "DRR1204616", "DRR1241993", "SRR38809975", "SRR40240789", "SRR40703101", "SRR41139699"],
+      "intestinal_mean_hk_ratio": 0.0017,
+      "mesenchymal_mean_hk_ratio": 0.3204,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.001, "Gpa33": 0.001, "Axin2": 0.000,
+        "Col1a1": 0.151, "Col1a2": 0.141, "Vim": 1.335, "Fn1": 0.103, "Thy1": 0.043, "Dcn": 0.149
+      }
+    },
+    "Fourth_Study1__in_vivo": {
+      "group": "Fourth_Study1",
+      "context": "in_vivo",
+      "n_runs": 9,
+      "runs": ["SRR13594944", "SRR13594945", "SRR13594946", "SRR13594947", "SRR13594948", "SRR13594949", "SRR13594950", "SRR13594951", "SRR13594952"],
+      "intestinal_mean_hk_ratio": 0.0365,
+      "mesenchymal_mean_hk_ratio": 0.0328,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.149, "Gpa33": 0.036, "Axin2": 0.068,
+        "Col1a1": 0.030, "Col1a2": 0.022, "Vim": 0.100, "Fn1": 0.018, "Thy1": 0.024, "Dcn": 0.004
+      }
+    },
+    "Fourth_Study2__in_vivo": {
+      "group": "Fourth_Study2",
+      "context": "in_vivo",
+      "n_runs": 5,
+      "runs": ["SRR36390739", "SRR36390740", "SRR36390741", "SRR36390742", "SRR36390743"],
+      "intestinal_mean_hk_ratio": 0.0353,
+      "mesenchymal_mean_hk_ratio": 0.0273,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.110, "Gpa33": 0.054, "Axin2": 0.083,
+        "Col1a1": 0.041, "Col1a2": 0.031, "Vim": 0.051, "Fn1": 0.033, "Thy1": 0.004, "Dcn": 0.004
+      }
+    },
+    "CMT93_Ctrl__in_vitro": {
+      "group": "CMT93_Ctrl",
+      "context": "in_vitro",
+      "n_runs": 1,
+      "runs": ["ERR18000544"],
+      "intestinal_mean_hk_ratio": 0.0272,
+      "mesenchymal_mean_hk_ratio": 0.1053,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.123, "Gpa33": 0.023, "Axin2": 0.000,
+        "Col1a1": 0.001, "Col1a2": 0.000, "Vim": 0.476, "Fn1": 0.155, "Thy1": 0.000, "Dcn": 0.000
+      }
+    },
+    "CC531_DMH__in_vitro": {
+      "group": "CC531_DMH",
+      "context": "in_vitro",
+      "n_runs": 3,
+      "runs": ["SRR23694011", "SRR23694012", "SRR23694013"],
+      "intestinal_mean_hk_ratio": 0.0247,
+      "mesenchymal_mean_hk_ratio": 0.0651,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.152, "Gpa33": 0.000, "Axin2": 0.004,
+        "Col1a1": 0.000, "Col1a2": 0.000, "Vim": 0.077, "Fn1": 0.313, "Thy1": 0.000, "Dcn": 0.000
+      }
+    },
+    "Unassigned__in_vitro": {
+      "group": "Unassigned",
+      "context": "in_vitro",
+      "n_runs": 2,
+      "runs": ["DRR992153", "SRR40841911"],
+      "intestinal_mean_hk_ratio": 0.0077,
+      "mesenchymal_mean_hk_ratio": 0.1683,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.033, "Gpa33": 0.021, "Axin2": 0.000,
+        "Col1a1": 0.026, "Col1a2": 0.000, "Vim": 0.890, "Fn1": 0.088, "Thy1": 0.000, "Dcn": 0.006
+      }
+    },
+    "Unassigned__in_vivo": {
+      "group": "Unassigned",
+      "context": "in_vivo",
+      "n_runs": 2,
+      "runs": ["SRR38996723", "SRR41202611"],
+      "intestinal_mean_hk_ratio": 0.0000,
+      "mesenchymal_mean_hk_ratio": 0.5987,
+      "per_gene_mean_hk_ratio": {
+        "Epcam": 0.000, "Gpa33": 0.000, "Axin2": 0.000,
+        "Col1a1": 0.208, "Col1a2": 0.539, "Vim": 1.979, "Fn1": 0.146, "Thy1": 0.211, "Dcn": 0.509
+      }
+    }
+  },
+  "per_run_in_vitro_A_and_B": {
+    "SRR37369568": {"group": "A", "Epcam": 0.0000, "Col1a1": 0.0000, "Col1a2": 0.0000, "Vim": 0.9717, "Fn1": 0.0226, "Thy1": 0.0000, "Dcn": 0.0000},
+    "SRR37568563": {"group": "A", "Epcam": 0.0000, "Col1a1": 0.0000, "Col1a2": 0.0000, "Vim": 1.2491, "Fn1": 0.0815, "Thy1": 0.0000, "Dcn": 0.0363},
+    "SRR37848866": {"group": "A", "Epcam": 0.0000, "Col1a1": 0.0726, "Col1a2": 0.0351, "Vim": 0.7781, "Fn1": 0.2602, "Thy1": 0.0171, "Dcn": 0.0938},
+    "DRR991593":   {"group": "B", "Epcam": 0.0000, "Col1a1": 0.0008, "Col1a2": 0.0661, "Vim": 1.0229, "Fn1": 0.0539, "Thy1": 0.0000, "Dcn": 0.0000},
+    "SRR31370619": {"group": "B", "Epcam": 0.0000, "Col1a1": 0.0016, "Col1a2": 0.0776, "Vim": 0.9363, "Fn1": 0.0134, "Thy1": 0.0000, "Dcn": 0.0063},
+    "SRR37543292": {"group": "B", "Epcam": 0.0000, "Col1a1": 0.0000, "Col1a2": 0.0451, "Vim": 1.7469, "Fn1": 0.1213, "Thy1": 0.0000, "Dcn": 0.0000},
+    "SRR37655217": {"group": "B", "Epcam": 0.0000, "Col1a1": 0.0650, "Col1a2": 0.0101, "Vim": 1.2425, "Fn1": 0.1290, "Thy1": 0.0000, "Dcn": 0.1102},
+    "SRR37846107": {"group": "B", "Epcam": 0.0000, "Col1a1": 0.0000, "Col1a2": 0.0288, "Vim": 0.6600, "Fn1": 0.0355, "Thy1": 0.0000, "Dcn": 0.0256},
+    "SRR39727630": {"group": "B", "Epcam": 0.0000, "Col1a1": 0.0020, "Col1a2": 0.1028, "Vim": 0.9344, "Fn1": 0.0211, "Thy1": 0.0000, "Dcn": 0.0045}
+  }
+}

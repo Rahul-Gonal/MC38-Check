@@ -1,0 +1,36 @@
+{
+  "target": "Tumor C (MC38-FABF / KRAS G13R)",
+  "status": "no_public_tumor_fastq_available_in_sra_ena",
+  "checks": {
+    "sra_queries_zero_hits": [
+      "MC38-FABF[All Fields]",
+      "FABF[All Fields] AND MC38[All Fields]",
+      "Brennick[Author] AND MC38[All Fields]",
+      "Agalioti[Author] AND MC38[All Fields]",
+      "\"MC38\"[All Fields] AND \"G13R\"[All Fields]",
+      "\"MC-38\"[All Fields] AND \"G13R\"[All Fields]",
+      "\"Kras G13R\" AND MC38",
+      "\"Srivastava\"[All Fields] AND \"MC38\"[All Fields]",
+      "\"MC38\" AND \"UConn\"[All Fields]"
+    ],
+    "biosample_and_ena_mc38_fabf_hits": 0,
+    "brennick_2021_jci": {
+      "pmid": "33320837",
+      "doi": "10.1172/JCI142823",
+      "linked_bioproject": "PRJNA681865",
+      "linked_geo": "GSE162432",
+      "sra_runs": [
+        {"run": "SRR13176123", "title": "Unpulsed BMDCs scRNA-seq", "spots": 454548001},
+        {"run": "SRR13176124", "title": "Fam171bMUT pulsed BMDCs scRNA-seq", "spots": 635917310},
+        {"run": "SRR13176125", "title": "Cd9MUT pulsed BMDCs scRNA-seq", "spots": 641576700}
+      ],
+      "note": "Only BMDC scRNA-seq runs are deposited in SRA; the MC38-FABF tumor exome mutation table (1,883 SNVs) was published as JCI supplemental material rather than raw SRA FASTQs."
+    },
+    "agalioti_2017_and_kras_geo": {
+      "pmid": "28508873",
+      "related_geo_microarrays": ["GSE130624 (PRJNA540827, GPL6246/GPL16570)", "GSE93369 (PRJNA360820)", "GSE93370 (PRJNA360821)"],
+      "sra_run_count": 0
+    },
+    "pilot_2024_2026_cohort_result": "0/26 BioProjects carried Kras_G13R (expected ~0.8/26 given #290's reported 4/126 = 3.2% frequency)."
+  }
+}

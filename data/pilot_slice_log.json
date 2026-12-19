@@ -1,0 +1,344 @@
+{
+  "total_runs": 46,
+  "anchor_max_reads": 150000,
+  "cohort_max_reads": 100000,
+  "total_slice_mb": 353.55,
+  "runs": [
+    {
+      "run_accession": "DRR1029859",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJDB41130",
+      "status": "cached",
+      "slice_bytes": 8319493
+    },
+    {
+      "run_accession": "DRR1118894",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJDB44181",
+      "status": "cached",
+      "slice_bytes": 8532257
+    },
+    {
+      "run_accession": "DRR1204616",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJDB43371",
+      "status": "cached",
+      "slice_bytes": 5688844
+    },
+    {
+      "run_accession": "DRR1241993",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJDB45267",
+      "status": "cached",
+      "slice_bytes": 8877507
+    },
+    {
+      "run_accession": "DRR991593",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJDB41032",
+      "status": "cached",
+      "slice_bytes": 8735407
+    },
+    {
+      "run_accession": "DRR992153",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJDB41097",
+      "status": "cached",
+      "slice_bytes": 6809605
+    },
+    {
+      "run_accession": "DRR994816",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJDB35177",
+      "status": "cached",
+      "slice_bytes": 9177106
+    },
+    {
+      "run_accession": "ERR17690381",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJEB123423",
+      "status": "fetched",
+      "accession": "ERR17690381",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR176/081/ERR17690381/ERR17690381_1.fastq.gz",
+      "reads_written": 100000,
+      "bytes_downloaded": 5046272,
+      "slice_bytes": 6118125
+    },
+    {
+      "run_accession": "ERR18000544",
+      "cohort_role": "cmt93_intestinal_control",
+      "bioproject": "PRJEB127440",
+      "status": "cached",
+      "slice_bytes": 3591962
+    },
+    {
+      "run_accession": "SRR13594944",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 8298791
+    },
+    {
+      "run_accession": "SRR13594945",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 9685661
+    },
+    {
+      "run_accession": "SRR13594946",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 12199812
+    },
+    {
+      "run_accession": "SRR13594947",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 11796497
+    },
+    {
+      "run_accession": "SRR13594948",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 12107814
+    },
+    {
+      "run_accession": "SRR13594949",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 7457676
+    },
+    {
+      "run_accession": "SRR13594950",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 12117005
+    },
+    {
+      "run_accession": "SRR13594951",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 7240491
+    },
+    {
+      "run_accession": "SRR13594952",
+      "cohort_role": "fourth_tumor_study1",
+      "bioproject": "PRJNA698537",
+      "status": "cached",
+      "slice_bytes": 12136447
+    },
+    {
+      "run_accession": "SRR23694011",
+      "cohort_role": "cc531_dmh_control",
+      "bioproject": "PRJNA940677",
+      "status": "cached",
+      "slice_bytes": 5981097
+    },
+    {
+      "run_accession": "SRR23694012",
+      "cohort_role": "cc531_dmh_control",
+      "bioproject": "PRJNA940677",
+      "status": "cached",
+      "slice_bytes": 13570847
+    },
+    {
+      "run_accession": "SRR23694013",
+      "cohort_role": "cc531_dmh_control",
+      "bioproject": "PRJNA940677",
+      "status": "cached",
+      "slice_bytes": 6869384
+    },
+    {
+      "run_accession": "SRR31370619",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1187211",
+      "status": "cached",
+      "slice_bytes": 8777493
+    },
+    {
+      "run_accession": "SRR36390739",
+      "cohort_role": "fourth_tumor_study2",
+      "bioproject": "PRJNA1378553",
+      "status": "cached",
+      "slice_bytes": 11841840
+    },
+    {
+      "run_accession": "SRR36390740",
+      "cohort_role": "fourth_tumor_study2",
+      "bioproject": "PRJNA1378553",
+      "status": "cached",
+      "slice_bytes": 11721100
+    },
+    {
+      "run_accession": "SRR36390741",
+      "cohort_role": "fourth_tumor_study2",
+      "bioproject": "PRJNA1378553",
+      "status": "cached",
+      "slice_bytes": 5187046
+    },
+    {
+      "run_accession": "SRR36390742",
+      "cohort_role": "fourth_tumor_study2",
+      "bioproject": "PRJNA1378553",
+      "status": "cached",
+      "slice_bytes": 9656739
+    },
+    {
+      "run_accession": "SRR36390743",
+      "cohort_role": "fourth_tumor_study2",
+      "bioproject": "PRJNA1378553",
+      "status": "cached",
+      "slice_bytes": 5115559
+    },
+    {
+      "run_accession": "SRR37369568",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1428597",
+      "status": "cached",
+      "slice_bytes": 7884947
+    },
+    {
+      "run_accession": "SRR37543292",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1434532",
+      "status": "cached",
+      "slice_bytes": 7753355
+    },
+    {
+      "run_accession": "SRR37568563",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1434342",
+      "status": "fetched",
+      "accession": "SRR37568563",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR375/063/SRR37568563/SRR37568563_1.fastq.gz",
+      "reads_written": 100000,
+      "bytes_downloaded": 6488064,
+      "slice_bytes": 7526734
+    },
+    {
+      "run_accession": "SRR37655217",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1417626",
+      "status": "cached",
+      "slice_bytes": 8503261
+    },
+    {
+      "run_accession": "SRR37846107",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1445074",
+      "status": "fetched",
+      "accession": "SRR37846107",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR378/007/SRR37846107/SRR37846107_1.fastq.gz",
+      "reads_written": 100000,
+      "bytes_downloaded": 6422528,
+      "slice_bytes": 7896964
+    },
+    {
+      "run_accession": "SRR37848866",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1445085",
+      "status": "cached",
+      "slice_bytes": 5973874
+    },
+    {
+      "run_accession": "SRR38809975",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1469797",
+      "status": "cached",
+      "slice_bytes": 5183988
+    },
+    {
+      "run_accession": "SRR38996723",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1474874",
+      "status": "fetched",
+      "accession": "SRR38996723",
+      "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR389/023/SRR38996723/SRR38996723_1.fastq.gz",
+      "reads_written": 100000,
+      "bytes_downloaded": 6750208,
+      "slice_bytes": 8348972
+    },
+    {
+      "run_accession": "SRR39048752",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1476166",
+      "status": "cached",
+      "slice_bytes": 5711299
+    },
+    {
+      "run_accession": "SRR39242170",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1480207",
+      "status": "cached",
+      "slice_bytes": 8028443
+    },
+    {
+      "run_accession": "SRR39727630",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1497911",
+      "status": "cached",
+      "slice_bytes": 8376381
+    },
+    {
+      "run_accession": "SRR40240789",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1514842",
+      "status": "cached",
+      "slice_bytes": 12065404
+    },
+    {
+      "run_accession": "SRR40254591",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1515203",
+      "status": "error:Failed streaming SRR40254591: [Errno 61] Connection refused"
+    },
+    {
+      "run_accession": "SRR40302044",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1515424",
+      "status": "cached",
+      "slice_bytes": 8306295
+    },
+    {
+      "run_accession": "SRR40703101",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1530462",
+      "status": "cached",
+      "slice_bytes": 5942145
+    },
+    {
+      "run_accession": "SRR40841911",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1534888",
+      "status": "cached",
+      "slice_bytes": 8811307
+    },
+    {
+      "run_accession": "SRR41139699",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1542613",
+      "status": "cached",
+      "slice_bytes": 7353786
+    },
+    {
+      "run_accession": "SRR41202611",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1544484",
+      "status": "cached",
+      "slice_bytes": 9447203
+    },
+    {
+      "run_accession": "SRR41916155",
+      "cohort_role": "mc38_2024_2026_cohort",
+      "bioproject": "PRJNA1566140",
+      "status": "error:No ENA FASTQ URL available for SRR41916155"
+    }
+  ]
+}

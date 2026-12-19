@@ -1,7 +1,12 @@
 # Feedback Submission Draft — Claude Conjectures #290
 
+**Verdict:** Independent computational support for Limitations 1 and 3, partial/low-n replication for Limitation 2, and concrete SRA metadata caveats for downstream MC38 audits.
+
 **Target Conjecture:** https://conjectures.claude.com/genome-gazing/290  
-**Repository:** https://github.com/Rahul-Gonal/mc38-check
+**Repository:** https://github.com/Rahul-Gonal/mc38-check  
+- **Date:** December 2026
+- **Version / Commit:** `5d0abfd`
+- **Reproduce:** `python3 -m unittest discover -s tests -v` and `./mc38-check data/slices/SRR13594944_slice.fastq.gz` (full run-level results in `data/pilot_classifications.csv`).
 
 ---
 
@@ -33,8 +38,11 @@ We built **`mc38-check`**, an independent, laptop-scale C++20/Python k-mer class
 
 | Cohort Role | BioProjects | Runs Audited | Primary Calls / Notes |
 |---|---:|---:|---|
-| Fourth Tumor Study 1 (`PRJNA698537` / `GSE165889`) | 1 | 9 | `9/9 Fourth`; *in vivo*; carries `Trp53 G263V`, `Eef1a1:1242:G>A`, `Epcam/Gpa33/Axin2` |
-| Fourth Tumor Study 2 (`PRJNA1378553`, tumor-only) | 1 | 5 (`+1 Blood ctrl`) | `5/5 Fourth`; *in vivo* (`34 Blood` runs excluded; `SRR36390768` used as normal control) |
+| Fourth Tumor Study 1 (`PRJNA698537` / `GSE165889`) | 1 | 9 | `9/9 Fourth`; *in vivo*; `1` seed training (`SRR13594944`) + `8` held-out (`Trp53 G263V` k-mer phased from `SRR13594948`); carries `Eef1a1:1242:G>A`, `Epcam/Gpa33/Axin2` |
+| Fourth Tumor Study 2 (`PRJNA1378553`, tumor-only) | 1 | 5 (`+1 Blood ctrl`) | `5/5 Fourth`; *in vivo*; `1` seed training (`SRR36390740`) + `4` held-out (`34 Blood` runs excluded; `SRR36390768` used as normal control) |
+| **Fourth Tumor Total** | **2** | **14** | **`14/14 Fourth` (2 seed training: `SRR13594944`, `SRR36390740` + 12 held-out)** |
 | CC531 DMH Rat Control (`PRJNA940677`) | 1 | 3 | `SRR23694011–013`; *in vitro*; all `Unassigned` on mouse MC38 markers |
 | CMT-93 Control (`PRJEB127440`) | 1 | 1 | `ERR18000544`; *in vitro*; `Epcam=0.123` HK ratio, `Unassigned` on MC38 markers |
 | 2024–2026 Bulk MC38 Cohort | 26 | 26 | `15 Tumor B (57.7%)`, `7 Tumor A (26.9%)`, `4 Unassigned (15.4%)`, `0 Fourth`, `0 C` |
+
+> Full per-run and per-BioProject calls for the 26 unseen 2024–2026 studies are in [`data/pilot_classifications.csv`](https://github.com/Rahul-Gonal/mc38-check/blob/main/data/pilot_classifications.csv) and [`data/pilot_audit_results.json`](https://github.com/Rahul-Gonal/mc38-check/blob/main/data/pilot_audit_results.json).

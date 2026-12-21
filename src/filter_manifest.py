@@ -5,10 +5,12 @@ and document all excluded non-tumor / sorted-immune accessions."""
 from __future__ import annotations
 
 import csv
+import json
 from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 MANIFEST_IN = DATA_DIR / "anchor_manifest.csv"
+SRA_XML_META = DATA_DIR / "pilot_sra_xml_full.json"
 MANIFEST_TUMOR_OUT = DATA_DIR / "pilot_eligible_manifest.csv"
 EXCLUDED_OUT = DATA_DIR / "excluded_non_tumor_runs.csv"
 
@@ -77,6 +79,7 @@ def classify_exclusion(row: dict[str, str]) -> str | None:
             row.get("cell_line", ""),
             row.get("sample_title", ""),
             row.get("sample_name", ""),
+            row.get("experiment_title", ""),
         ]
     ).lower()
     for kw in NON_TUMOR_KEYWORDS:
@@ -89,15 +92,35 @@ def classify_exclusion(row: dict[str, str]) -> str | None:
     return None
 
 
+def load_experiment_titles(meta_path: Path = SRA_XML_META) -> dict[str, str]:
+    """Load run_accession -> experiment_title from SRA XML metadata when available."""
+    if not meta_path.exists():
+        return {}
+    raw = json.loads(meta_path.read_text(encoding="utf-8"))
+    if isinstance(raw, dict):
+        return {acc: str(rec.get("experiment_title", "")) for acc, rec in raw.items() if isinstance(rec, dict)}
+    if isinstance(raw, list):
+        return {
+            str(rec.get("run_accession", "")): str(rec.get("experiment_title", ""))
+            for rec in raw
+            if isinstance(rec, dict) and rec.get("run_accession")
+        }
+    return {}
+
+
 def main() -> int:
     with MANIFEST_IN.open("r", encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
         fieldnames = list(rows[0].keys())
 
+    exp_titles = load_experiment_titles()
     eligible: list[dict[str, str]] = []
     excluded: list[dict[str, str]] = []
     for r in rows:
-        reason = classify_exclusion(r)
+        r_check = dict(r)
+        if not r_check.get("experiment_title"):
+            r_check["experiment_title"] = exp_titles.get(r.get("run_accession", ""), "")
+        reason = classify_exclusion(r_check)
         if reason is None:
             eligible.append(r)
         else:

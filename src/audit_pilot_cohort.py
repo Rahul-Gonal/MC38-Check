@@ -215,6 +215,10 @@ def main() -> int:
     clf_records: list[dict[str, Any]] = []
     run_group_map: dict[str, str] = {}
 
+    # Derive training runs directly from marker provenance so marker-source runs (e.g.
+    # SRR13594948 used for Trp53_901_T) are not mistakenly counted as held-out.
+    training_runs = set(train_A + train_B + train_F) | {ref_acc for _, _, _, ref_acc in f_specs}
+
     for r in pilot_rows:
         acc = r["run_accession"]
         fq_gz = slices_dir / f"{acc}_slice.fastq.gz"
@@ -243,7 +247,7 @@ def main() -> int:
                 "bioproject": r["bioproject"],
                 "cohort_role": r["cohort_role"],
                 "sample_title": r["sample_title"],
-                "is_training_run": acc in set(train_A + train_B + train_F),
+                "is_training_run": acc in training_runs,
                 "predicted_group": pred,
                 "confidence_flag": clf["confidence_flag"],
                 "reads_scanned": clf["reads_scanned"],

@@ -100,10 +100,31 @@ def variant_key(v: dict[str, Any]) -> str:
 
 
 def main() -> int:
+    # Strictly bounded training runs: all classification marker-source runs
+    # (derived directly below from train_A, train_B, train_F, b_specs, f_specs).
+    # Note: Rpa1_edit_2350_G (SRR13594946) and Rpa1_edit_2781_G (SRR13594947) are
+    # non-classifying Shared_Editing probes and are NOT used for tumor assignment.
     runs: list[dict[str, Any]] = json.loads((DATA_DIR / "pilot_pileups_and_expr.json").read_text(encoding="utf-8"))
     mrna_seqs = read_fa(DATA_DIR / "refseq_expanded_mrna.fa")
     seed_meta = json.loads((DATA_DIR / "tumor_markers_seed.json").read_text(encoding="utf-8"))
     slices_dir = DATA_DIR / "slices"
+
+    # Respect filter_manifest.py exclusions (while keeping explicitly assigned negative controls)
+    excluded_path = DATA_DIR / "excluded_non_tumor_runs.csv"
+    excluded_accs: set[str] = set()
+    if excluded_path.exists():
+        with excluded_path.open("r", encoding="utf-8") as fh:
+            for erow in csv.DictReader(fh):
+                if erow.get("cohort_role") not in ("cc531_dmh_control", "cmt93_intestinal_control"):
+                    excluded_accs.add(erow["run_accession"])
+
+    pilot_rows = [
+        r for r in csv.DictReader((DATA_DIR / "pilot_panel.csv").open("r", encoding="utf-8"))
+        if r["cohort_role"] in ("cc531_dmh_control", "cmt93_intestinal_control")
+        or r["run_accession"] not in excluded_accs
+    ]
+    allowed_accs = {r["run_accession"] for r in pilot_rows}
+    runs = [r for r in runs if r["run_accession"] in allowed_accs]
 
     mouse_runs = [r for r in runs if r["cohort_role"] not in ("cc531_dmh_control", "cmt93_intestinal_control")]
     rat_runs = [r for r in runs if r["cohort_role"] == "cc531_dmh_control"]
@@ -179,7 +200,7 @@ def main() -> int:
         seq27 = extract_phased_27mer(slices_dir / f"{ref_acc}_slice.fastq.gz", mrna_seqs[gene], pos, alt)
         add_marker(f"{gene}_{pos}_{alt}", "Tumor_B", seq27, f"Tumor_B marker from {ref_acc}")
 
-    # 4. Fourth tumor phased markers from Study1 (SRR13594944) + Study2 (SRR36390740)
+    # 4. Fourth tumor phased markers from Study1 (SRR13594944, SRR13594948) + Study2 (SRR36390740)
     f_specs = [
         ("Eef1a1", 1242, "A", "SRR13594944"),
         ("Eef2", 1248, "T", "SRR13594944"),
@@ -210,14 +231,17 @@ def main() -> int:
     (DATA_DIR / "tumor_markers_27mer.json").write_text(json.dumps(markers_out, indent=2), encoding="utf-8")
     print(f"[markers] Built {len(markers_out)} phased 27-mer markers -> {tsv_path}", file=sys.stderr)
 
-    # Run mc38_check across all 44 pilot slices
-    pilot_rows = list(csv.DictReader((DATA_DIR / "pilot_panel.csv").open("r", encoding="utf-8")))
+    # Run mc38_check across all eligible pilot slices
     clf_records: list[dict[str, Any]] = []
     run_group_map: dict[str, str] = {}
 
     # Derive training runs directly from marker provenance so marker-source runs (e.g.
     # SRR13594948 used for Trp53_901_T) are not mistakenly counted as held-out.
-    training_runs = set(train_A + train_B + train_F) | {ref_acc for _, _, _, ref_acc in f_specs}
+    training_runs = (
+        set(train_A + train_B + train_F)
+        | {ref_acc for _, _, _, ref_acc in b_specs}
+        | {ref_acc for _, _, _, ref_acc in f_specs}
+    )
 
     for r in pilot_rows:
         acc = r["run_accession"]
@@ -502,9 +526,9 @@ def main() -> int:
     }
     (DATA_DIR / "pilot_audit_results.json").write_text(json.dumps(audit_bundle, indent=2), encoding="utf-8")
     print("[write] data/pilot_audit_results.json & data/pilot_classifications.csv", file=sys.stderr)
-    print("Cohort 2024-2026 (all 26):", audit_bundle["pilot_summary"]["cohort_distribution"])
-    print("Cohort 2024-2026 (23 held-out):", audit_bundle["pilot_summary"]["cohort_heldout_distribution"])
-    print("Fourth held-out (12 runs):", audit_bundle["pilot_summary"]["fourth_heldout_predictions"])
+    print(f"Cohort 2024-2026 (all {len(cohort_only)}):", audit_bundle["pilot_summary"]["cohort_distribution"])
+    print(f"Cohort 2024-2026 ({len(cohort_heldout)} held-out):", audit_bundle["pilot_summary"]["cohort_heldout_distribution"])
+    print(f"Fourth held-out ({len(fourth_heldout)} runs):", audit_bundle["pilot_summary"]["fourth_heldout_predictions"])
     return 0
 
 

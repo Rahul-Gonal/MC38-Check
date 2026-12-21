@@ -5,6 +5,7 @@ from data/pilot_audit_results.json and data/pilot_classifications.csv.
 
 from __future__ import annotations
 
+from decimal import Decimal, ROUND_HALF_UP
 import html
 import json
 import math
@@ -16,6 +17,13 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 FIG_DIR = ROOT / "reports" / "figures"
+
+
+def fmt_pct_half_up(num: int, den: int) -> str:
+    if den <= 0:
+        return "0.0%"
+    val = (Decimal(num) * Decimal(100)) / Decimal(den)
+    return f"{val.quantize(Decimal('0.1'), rounding=ROUND_HALF_UP)}%"
 
 
 def svg_to_png(svg_path: Path, png_path: Path, width: int, height: int, scale: int = 2) -> None:
@@ -96,7 +104,9 @@ def make_fig1_spectra(audit: dict[str, Any]) -> tuple[Path, Path]:
         elems.append(f'<line x1="{x_ca + bar_w/2:.1f}" y1="{y_ca_hi:.1f}" x2="{x_ca + bar_w/2:.1f}" y2="{y_ca_lo:.1f}" stroke="#111827" stroke-width="1.4"/>')
         elems.append(f'<line x1="{x_ca + bar_w/2 - 4:.1f}" y1="{y_ca_hi:.1f}" x2="{x_ca + bar_w/2 + 4:.1f}" y2="{y_ca_hi:.1f}" stroke="#111827" stroke-width="1.4"/>')
         elems.append(f'<line x1="{x_ca + bar_w/2 - 4:.1f}" y1="{y_ca_lo:.1f}" x2="{x_ca + bar_w/2 + 4:.1f}" y2="{y_ca_lo:.1f}" stroke="#111827" stroke-width="1.4"/>')
-        elems.append(f'<text x="{x_ca + bar_w/2:.1f}" y="{y_ca_hi - 5:.1f}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">{ca:.1f}%</text>')
+        ca_cnt = sp["counts"]["C>A"]
+        ct_cnt = sp["counts"]["C>T"]
+        elems.append(f'<text x="{x_ca + bar_w/2:.1f}" y="{y_ca_hi - 5:.1f}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400e">{fmt_pct_half_up(ca_cnt, n_snv)}</text>')
 
         x_ct = cx + 3
         y_ct = pad_t + plot_h * (1.0 - ct / 100.0)
@@ -107,7 +117,7 @@ def make_fig1_spectra(audit: dict[str, Any]) -> tuple[Path, Path]:
         elems.append(f'<line x1="{x_ct + bar_w/2:.1f}" y1="{y_ct_hi:.1f}" x2="{x_ct + bar_w/2:.1f}" y2="{y_ct_lo:.1f}" stroke="#111827" stroke-width="1.4"/>')
         elems.append(f'<line x1="{x_ct + bar_w/2 - 4:.1f}" y1="{y_ct_hi:.1f}" x2="{x_ct + bar_w/2 + 4:.1f}" y2="{y_ct_hi:.1f}" stroke="#111827" stroke-width="1.4"/>')
         elems.append(f'<line x1="{x_ct + bar_w/2 - 4:.1f}" y1="{y_ct_lo:.1f}" x2="{x_ct + bar_w/2 + 4:.1f}" y2="{y_ct_lo:.1f}" stroke="#111827" stroke-width="1.4"/>')
-        elems.append(f'<text x="{x_ct + bar_w/2:.1f}" y="{y_ct_hi - 5:.1f}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">{ct:.1f}%</text>')
+        elems.append(f'<text x="{x_ct + bar_w/2:.1f}" y="{y_ct_hi - 5:.1f}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">{fmt_pct_half_up(ct_cnt, n_snv)}</text>')
 
         l1, l2 = lbl.split("\n")
         y_lbl = pad_t + plot_h + 18
@@ -285,7 +295,7 @@ def make_fig3_cohort(audit: dict[str, Any]) -> tuple[Path, Path]:
         bx = cx - bar_w / 2
         by = pad_t + plot_h - bh
         elems.append(f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bar_w:.1f}" height="{bh:.1f}" fill="{col}" rx="4"/>')
-        elems.append(f'<text x="{cx:.1f}" y="{by - 8:.1f}" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">{cnt} ({pct:.1f}%)</text>')
+        elems.append(f'<text x="{cx:.1f}" y="{by - 8:.1f}" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">{cnt} ({fmt_pct_half_up(cnt, total)})</text>')
         elems.append(f'<text x="{cx:.1f}" y="{pad_t + plot_h + 22}" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">{html.escape(lbl)}</text>')
 
     elems.append("</svg>")

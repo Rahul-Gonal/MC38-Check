@@ -1,23 +1,23 @@
 {
   "pilot_summary": {
-    "total_runs": 44,
+    "total_runs": 43,
     "fourth_study1_runs": 9,
     "fourth_study2_runs": 5,
     "cc531_runs": 3,
     "cmt93_runs": 1,
-    "cohort_2024_2026_runs": 26,
+    "cohort_2024_2026_runs": 25,
     "cohort_distribution": {
       "B": 15,
       "Unassigned": 4,
-      "A": 7
+      "A": 6
     },
     "cohort_heldout_distribution": {
       "B": 13,
       "Unassigned": 4,
-      "A": 6
+      "A": 5
     },
     "fourth_heldout_predictions": {
-      "Fourth": 12
+      "Fourth": 11
     }
   },
   "discovered_markers": [
@@ -229,7 +229,7 @@
   "audit1_sharing": {
     "filtered_non_paralog": {
       "group_counts": {
-        "A": 7,
+        "A": 6,
         "B": 15,
         "Fourth": 14
       },
@@ -238,11 +238,11 @@
     },
     "unfiltered_50pct": {
       "group_counts": {
-        "A": 7,
+        "A": 6,
         "B": 15,
         "Fourth": 14
       },
-      "cross_group_shared_count": 7,
+      "cross_group_shared_count": 9,
       "cross_group_shared_variants": [
         {
           "variant_id": "Tuba1b:1009:A>G",
@@ -251,7 +251,7 @@
             "B"
           ],
           "group_fractions": {
-            "A": 0.7143,
+            "A": 0.8333,
             "B": 0.6667,
             "Fourth": 0.2143
           }
@@ -259,11 +259,12 @@
         {
           "variant_id": "Tuba1b:1123:T>C",
           "groups_meeting_threshold": [
+            "A",
             "B",
             "Fourth"
           ],
           "group_fractions": {
-            "A": 0.4286,
+            "A": 0.5,
             "B": 0.6,
             "Fourth": 0.5714
           }
@@ -271,11 +272,12 @@
         {
           "variant_id": "Tuba1b:319:T>C",
           "groups_meeting_threshold": [
+            "A",
             "B",
             "Fourth"
           ],
           "group_fractions": {
-            "A": 0.4286,
+            "A": 0.5,
             "B": 0.8,
             "Fourth": 0.6429
           }
@@ -283,11 +285,12 @@
         {
           "variant_id": "Tuba1b:367:C>T",
           "groups_meeting_threshold": [
+            "A",
             "B",
             "Fourth"
           ],
           "group_fractions": {
-            "A": 0.4286,
+            "A": 0.5,
             "B": 0.6667,
             "Fourth": 0.5
           }
@@ -300,9 +303,33 @@
             "Fourth"
           ],
           "group_fractions": {
-            "A": 0.5714,
+            "A": 0.6667,
             "B": 0.5333,
             "Fourth": 0.5
+          }
+        },
+        {
+          "variant_id": "Tuba1b:481:T>C",
+          "groups_meeting_threshold": [
+            "A",
+            "B"
+          ],
+          "group_fractions": {
+            "A": 0.5,
+            "B": 0.8667,
+            "Fourth": 0.3571
+          }
+        },
+        {
+          "variant_id": "Tuba1b:688:C>T",
+          "groups_meeting_threshold": [
+            "A",
+            "B"
+          ],
+          "group_fractions": {
+            "A": 0.5,
+            "B": 0.6,
+            "Fourth": 0.2857
           }
         },
         {
@@ -312,7 +339,7 @@
             "B"
           ],
           "group_fractions": {
-            "A": 0.7143,
+            "A": 0.8333,
             "B": 0.5333,
             "Fourth": 0.1429
           }
@@ -324,7 +351,7 @@
             "B"
           ],
           "group_fractions": {
-            "A": 0.8571,
+            "A": 1.0,
             "B": 0.6667,
             "Fourth": 0.0714
           }
@@ -336,14 +363,14 @@
         "variant_id": "B2m:240:G>A",
         "group_run_counts": {
           "B": 5,
-          "A": 4
+          "A": 3
         }
       },
       {
         "variant_id": "B2m:458:C>T",
         "group_run_counts": {
           "Fourth": 1,
-          "A": 3,
+          "A": 2,
           "B": 2
         }
       },
@@ -351,7 +378,7 @@
         "variant_id": "B2m:516:C>T",
         "group_run_counts": {
           "Fourth": 2,
-          "A": 3,
+          "A": 2,
           "B": 2
         }
       },
@@ -359,7 +386,7 @@
         "variant_id": "B2m:678:C>T",
         "group_run_counts": {
           "Fourth": 1,
-          "A": 3,
+          "A": 2,
           "B": 2
         }
       },
@@ -418,7 +445,7 @@
         "variant_id": "Rps27a:324:T>C",
         "group_run_counts": {
           "Fourth": 4,
-          "A": 3,
+          "A": 2,
           "B": 1
         }
       },
@@ -434,7 +461,7 @@
         "group_run_counts": {
           "Fourth": 13,
           "B": 3,
-          "A": 2
+          "A": 1
         }
       },
       {
@@ -514,7 +541,7 @@
         "group_run_counts": {
           "Fourth": 5,
           "B": 7,
-          "A": 6
+          "A": 5
         }
       },
       {
@@ -522,7 +549,7 @@
         "group_run_counts": {
           "Fourth": 5,
           "B": 7,
-          "A": 6
+          "A": 5
         }
       }
     ]
@@ -579,38 +606,38 @@
       }
     },
     "A": {
-      "run_count": 7,
-      "unique_snvs": 91,
+      "run_count": 6,
+      "unique_snvs": 85,
       "spectrum": {
-        "total_sbs": 91,
+        "total_sbs": 85,
         "counts": {
           "C>A": 7,
-          "C>G": 12,
-          "C>T": 18,
+          "C>G": 10,
+          "C>T": 15,
           "T>A": 5,
-          "T>C": 34,
+          "T>C": 33,
           "T>G": 15
         },
         "shares": {
-          "C>A": 0.076923,
-          "C>G": 0.131868,
-          "C>T": 0.197802,
-          "T>A": 0.054945,
-          "T>C": 0.373626,
-          "T>G": 0.164835
+          "C>A": 0.082353,
+          "C>G": 0.117647,
+          "C>T": 0.176471,
+          "T>A": 0.058824,
+          "T>C": 0.388235,
+          "T>G": 0.176471
         },
         "c_to_a_share_ci95": [
-          0.03776,
-          0.150359
+          0.040464,
+          0.16036
         ],
         "c_to_t_share_ci95": [
-          0.128945,
-          0.29114
+          0.109964,
+          0.270956
         ],
-        "cosine_similarity": 0.968399,
+        "cosine_similarity": 0.972971,
         "cosine_ci95": [
-          0.845515,
-          0.984841
+          0.852424,
+          0.986847
         ]
       },
       "strand_bias": {
@@ -1031,47 +1058,47 @@
   },
   "audit3_expression": {
     "A": {
-      "n_runs": 7,
-      "intestinal_mean_hk_ratio": 0.0009,
-      "mesenchymal_mean_hk_ratio": 0.1905,
+      "n_runs": 6,
+      "intestinal_mean_hk_ratio": 0.0008,
+      "mesenchymal_mean_hk_ratio": 0.2003,
       "intestinal_mean_kpm": 0.12,
-      "mesenchymal_mean_kpm": 28.26,
+      "mesenchymal_mean_kpm": 30.59,
       "per_gene": {
         "Actb": {
-          "mean_kpm": 166.987,
-          "mean_hk_ratio": 1.1513
+          "mean_kpm": 161.729,
+          "mean_hk_ratio": 1.039
         },
         "Axin2": {
           "mean_kpm": 0.0,
           "mean_hk_ratio": 0.0
         },
         "Cdh17": {
-          "mean_kpm": 0.058,
-          "mean_hk_ratio": 0.0005
+          "mean_kpm": 0.068,
+          "mean_hk_ratio": 0.0006
         },
         "Col1a1": {
-          "mean_kpm": 3.799,
-          "mean_hk_ratio": 0.0272
+          "mean_kpm": 4.262,
+          "mean_hk_ratio": 0.0302
         },
         "Col1a2": {
-          "mean_kpm": 2.947,
-          "mean_hk_ratio": 0.021
+          "mean_kpm": 3.127,
+          "mean_hk_ratio": 0.0216
         },
         "Dcn": {
-          "mean_kpm": 14.027,
-          "mean_hk_ratio": 0.1005
+          "mean_kpm": 15.3,
+          "mean_hk_ratio": 0.1075
         },
         "Epcam": {
-          "mean_kpm": 0.152,
-          "mean_hk_ratio": 0.0009
+          "mean_kpm": 0.178,
+          "mean_hk_ratio": 0.001
         },
         "Fn1": {
-          "mean_kpm": 18.513,
-          "mean_hk_ratio": 0.1325
+          "mean_kpm": 20.948,
+          "mean_hk_ratio": 0.1485
         },
         "Gapdh": {
-          "mean_kpm": 385.204,
-          "mean_hk_ratio": 2.4696
+          "mean_kpm": 429.8,
+          "mean_hk_ratio": 2.701
         },
         "Gpa33": {
           "mean_kpm": 0.0,
@@ -1082,28 +1109,28 @@
           "mean_hk_ratio": 0.0
         },
         "Hprt": {
-          "mean_kpm": 10.746,
-          "mean_hk_ratio": 0.0696
+          "mean_kpm": 11.832,
+          "mean_hk_ratio": 0.0747
         },
         "Lgals4": {
-          "mean_kpm": 0.589,
-          "mean_hk_ratio": 0.0044
+          "mean_kpm": 0.504,
+          "mean_hk_ratio": 0.0034
         },
         "Rpl13a": {
-          "mean_kpm": 144.806,
-          "mean_hk_ratio": 0.9549
+          "mean_kpm": 152.283,
+          "mean_hk_ratio": 0.961
         },
         "Thy1": {
-          "mean_kpm": 1.858,
-          "mean_hk_ratio": 0.0155
+          "mean_kpm": 1.103,
+          "mean_hk_ratio": 0.0083
         },
         "Vil1": {
-          "mean_kpm": 0.058,
-          "mean_hk_ratio": 0.0005
+          "mean_kpm": 0.068,
+          "mean_hk_ratio": 0.0006
         },
         "Vim": {
-          "mean_kpm": 128.444,
-          "mean_hk_ratio": 0.8462
+          "mean_kpm": 138.812,
+          "mean_hk_ratio": 0.8858
         }
       }
     },

@@ -16,16 +16,16 @@ Conjecture **#290** found that public DNA/RNA sequencing samples labeled "MC38" 
 
 ## What Our Independent Audit Found
 
-We tested 44 bounded RNA-seq slices (plus 1 normal C57BL/6 Blood control; **353.55 MB total**) using a C++20 27-mer matcher and transcript-pileup auditor:
+We tested **43 active bounded RNA-seq slices** (`345.90 MB`, plus 1 normal C57BL/6 Blood control, `8.23 MB` = **354.13 MB** active total; `SRR39242170` TAMs automatically excluded via `experiment_title`) using a C++20 27-mer matcher and transcript-pileup auditor:
 
-1. **No hidden shared founding drivers (Limitation 1):** Even after relaxing variant filters (`depth >= 2, alt >= 2`), we found **0** shared non-paralog cancer drivers across Groups A, B, and Fourth. The only cross-group hits were 7 `Tuba1b` tubulin-paralog artifacts and the known `Rpa1:2350:A>G` RNA-editing site.
+1. **No hidden shared founding drivers (Limitation 1):** Even after relaxing variant filters (`depth >= 2, alt >= 2`), we found **0** shared non-paralog cancer drivers across Groups A, B, and Fourth. The only cross-group hits at `>= 50%` were **9** `Tuba1b` tubulin-paralog artifacts and (under relaxed `>= 2`-run sharing) the known `Rpa1:2350:A>G` RNA-editing site.
 2. **Non-circular colon vs. mesenchymal expression (Limitation 3):** Using a fresh 17-gene panel (`3,400` RefSeq CDS 27-mers) built **without** filtering against A/B/C:
-   * **Fourth Tumor** expressed **\~36–40× higher** colon epithelial markers (`Epcam`, `Gpa33`, `Axin2`) than Groups A and B.
+   * **Fourth Tumor** expressed **`~35–46×` higher** colon epithelial markers (`Epcam`, `Gpa33`, `Axin2`) than Groups A (`0.0008`, `n=6`) and B (`0.0010`, `n=15`).
    * Separating pure ***in vitro*** cultures from *in vivo* tumors showed that **`Vim`** is genuinely tumor-intrinsic in Groups A (`1.000`) and B (`1.091`) where colon markers are absent (`0.000`), while matrix/fibroblast genes (`Col1a1`, `Col1a2`, `Dcn`, `Thy1`) are strongly inflated by *in vivo* host stroma.
-3. **Mutational spectra (Limitation 2):** After subtracting normal C57BL/6 Blood (`SRR36390768`), clonal group-private SNVs showed **60.0% `C>A`** in Tumor A (`n=5`) vs. **75.0% `C>T`** in Fourth Tumor (`n=16`). (Tumor B's small `n=7` slice had a wide confidence interval and is flagged as a depth caveat in the report.)
+3. **Mutational spectra (Limitation 2):** After subtracting normal C57BL/6 Blood (`SRR36390768`), clonal group-private SNVs showed **60.0% `C>A`** in Tumor A (`n=5`) vs. **75.0% `C>T`** (`6.3% C>A`, half-up) in Fourth Tumor (`n=16`). (Tumor B's small `n=7` slice had a wide confidence interval and is flagged as a depth caveat in the report.)
 4. **2024–2026 cohort check:**
-   * **12/12 (100%)** held-out Fourth Tumor runs classified correctly.
-   * Across **26 unseen 2024–2026 bulk MC38 BioProjects**: **15 (57.7%) Tumor B**, **7 (26.9%) Tumor A**, **0** Tumor C or Fourth, and **4 (15.4%) Unassigned**.
+   * **11/11 (100%)** held-out Fourth Tumor runs classified correctly (`3` training runs: `SRR13594944`, `SRR13594948`, `SRR36390740`).
+   * Across **25 unseen 2024–2026 bulk MC38 BioProjects**: **15 (60.0%) Tumor B**, **6 (24.0%) Tumor A**, **0** Tumor C or Fourth, and **4 (16.0%) Unassigned**.
    * All negative controls (`CC531` rat 3/3, `CMT-93` 1/1) cleanly returned `Unassigned`.
 
 ---
@@ -43,7 +43,7 @@ clang++ -std=c++20 -O3 -Wall -Wextra -Werror src/kmer_index.cpp -o bin/kmer_inde
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt  # if present; core CLI uses standard library + matplotlib for plots
+pip install httpx playwright  # core CLI uses stdlib + httpx for ENA streaming; playwright for SVG->PNG plots
 ```
 
 ### 3. Run `mc38-check` on a sample
@@ -51,11 +51,11 @@ pip install -r requirements.txt  # if present; core CLI uses standard library + 
 You can pass a local `.fastq`/`.fasta` (plain or `.gz`), stdin (`-`), or an SRA/ENA accession:
 
 ```bash
-# Local file
-./mc38-check data/slices/SRR13594944_slice.fastq.gz
+# SRA accession (streams a bounded slice, default 1,000,000 reads; data/slices/ is gitignored)
+./mc38-check SRR13594944 --max-reads 100000
 
-# SRA accession (streams a bounded slice, default 1,000,000 reads)
-./mc38-check SRR13594944 --max-reads 500000
+# Local file (if you have downloaded or cached a FASTQ/FASTA slice)
+./mc38-check path/to/sample.fastq.gz
 ```
 
 Example output:
@@ -101,7 +101,7 @@ mc38-check/
 ## Key Limitations to Know
 
 * **Small SNV counts:** Clonal group-private mutation counts are small (`n=5` A, `n=7` B, `n=16` Fourth) due to bounded slice depths across 148 mRNAs.
-* **Tumor C (`MC38-FABF` / `KRAS G13R`)**: No public raw tumor FASTQs are available in SRA/ENA for this rare group (\~3.2% of studies in #290), so `0/26` unseen studies matched C.
+* **Tumor C (`MC38-FABF` / `KRAS G13R`)**: No public raw tumor FASTQs are available in SRA/ENA for this rare group (\~3.2% of studies in #290), so `0/25` unseen studies matched C.
 * **SRA metadata noise:** Searches for `"MC38"` often pull in non-tumor samples (e.g., 34 `Blood` runs in `PRJNA1378553`, sorted TAMs, `CD45+` immune cells, `CMT-93`, and 10x barcode reads). Always filter to bulk tumor runs before running audits.
 
 ---

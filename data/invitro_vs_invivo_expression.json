@@ -1,5 +1,14 @@
 {
-  "notes": "Context labels verified from full NCBI SRA XML attributes (data/pilot_sra_xml_full.json). SRR39242170 is flagged separately as in_vivo_TAM_flag ('Tumor-associated macrophages, BCG treated, MC38 model'). Values are mean ratios to housekeeping median KPM (Actb, Gapdh, Hprt, Rpl13a).",
+  "notes": "Context labels verified from full NCBI SRA XML attributes (data/pilot_sra_xml_full.json). SRR39242170 ('Tumor-associated macrophages, BCG treated, MC38 model') is now excluded at the manifest stage via src/filter_manifest.py (experiment_title keyword 'macrophage') and removed from active groups below. Values are mean ratios to housekeeping median KPM (Actb, Gapdh, Hprt, Rpl13a).",
+  "excluded_runs": {
+    "SRR39242170": {
+      "reason": "non_bulk_mc38_keyword:macrophage",
+      "experiment_title": "Tumor-associated macrophages, BCG treated, MC38 model",
+      "prior_group_before_exclusion": "A",
+      "intestinal_mean_hk_ratio": 0.0014,
+      "mesenchymal_mean_hk_ratio": 0.1314
+    }
+  },
   "groups": {
     "A__in_vitro": {
       "group": "A",
@@ -23,18 +32,6 @@
       "per_gene_mean_hk_ratio": {
         "Epcam": 0.002, "Gpa33": 0.000, "Axin2": 0.000,
         "Col1a1": 0.036, "Col1a2": 0.032, "Vim": 0.772, "Fn1": 0.176, "Thy1": 0.011, "Dcn": 0.172
-      }
-    },
-    "A__in_vivo_TAM_flag": {
-      "group": "A",
-      "context": "in_vivo_TAM_flag",
-      "n_runs": 1,
-      "runs": ["SRR39242170"],
-      "intestinal_mean_hk_ratio": 0.0014,
-      "mesenchymal_mean_hk_ratio": 0.1314,
-      "per_gene_mean_hk_ratio": {
-        "Epcam": 0.000, "Gpa33": 0.000, "Axin2": 0.000,
-        "Col1a1": 0.009, "Col1a2": 0.017, "Vim": 0.609, "Fn1": 0.036, "Thy1": 0.059, "Dcn": 0.059
       }
     },
     "B__in_vitro": {
